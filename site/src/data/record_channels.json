@@ -881,7 +881,7 @@
           "COTSENDB": 69618,
           "CST": 17511,
           "CST-H": 1042,
-          "CSTRLIN": 1890504,
+          "CSTRLIN": 1890494,
           "CTY": 13992,
           "CTY-L": 205,
           "CULASPACE": 0,
@@ -891,11 +891,11 @@
           "EG-CALB": 18410,
           "EXLCZ": null,
           "FR-PAAMA": 38389,
-          "FRPJT": 35700,
+          "FRPJT": 35699,
           "GIS": 0,
           "GOBI": 0,
           "GPO": 232,
-          "GYWOH": 125781,
+          "GYWOH": 125780,
           "HSP": 0,
           "ICU": 10541,
           "IDCOTSEN": 70511,
@@ -1074,7 +1074,7 @@
           "NNCORM": 0,
           "OCLCCM-CC": 0,
           "OCLCCM-OWNED": 0,
-          "OCOLC": 6598873,
+          "OCOLC": 6598874,
           "OCOLC-I": 0,
           "OCOLC-M": 0,
           "POOF1": 0,
@@ -1125,13 +1125,13 @@
         "jhu": 1719936,
         "mit": 1447255,
         "penn": 7709137,
-        "princeton": 6315213,
+        "princeton": 6315358,
         "stanford": 10271888,
-        "yale": 7064405
+        "yale": 7064406
       }
     }
   },
-  "generated_at": "2026-11-29T15:02:02.737528+00:00",
+  "generated_at": "2026-11-30T15:02:01.870991+00:00",
   "per_org": [
     {
       "counts": {
@@ -1336,11 +1336,11 @@
     {
       "counts": {
         "alma_cz": null,
-        "any_system": 6264192,
+        "any_system": 6264343,
         "local_system": 5669310,
         "oclc": 6086102,
-        "pod_system": 110543,
-        "rlin": 1890504
+        "pod_system": 110542,
+        "rlin": 1890494
       },
       "coverage": {
         "alma_cz": null,
@@ -1348,10 +1348,10 @@
         "local_system": 0.8977,
         "oclc": 0.9637,
         "pod_system": 0.0175,
-        "rlin": 0.2994
+        "rlin": 0.2993
       },
       "org": "princeton",
-      "records": 6315213
+      "records": 6315358
     },
     {
       "counts": {
@@ -1376,9 +1376,9 @@
     {
       "counts": {
         "alma_cz": 0,
-        "any_system": 7060295,
+        "any_system": 7060296,
         "local_system": 7049709,
-        "oclc": 6598873,
+        "oclc": 6598874,
         "pod_system": 24532,
         "rlin": 1563362
       },
@@ -1391,7 +1391,7 @@
         "rlin": 0.2213
       },
       "org": "yale",
-      "records": 7064405
+      "records": 7064406
     }
   ],
   "sql": [
