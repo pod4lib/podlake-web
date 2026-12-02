@@ -28,7 +28,7 @@
         "brown": {
           "aggregator": 0,
           "finding_aid": 0,
-          "other": 2360,
+          "other": 2363,
           "repository": 107,
           "resolver": null,
           "vendor": 863
@@ -99,7 +99,7 @@
         },
         "penn": {
           "aggregator": 0,
-          "finding_aid": 36511,
+          "finding_aid": 36512,
           "other": 990,
           "repository": 8905,
           "resolver": 5997,
@@ -135,15 +135,15 @@
         "brown": 17438,
         "chicago": 133649,
         "columbia": 103132,
-        "cornell": 52080,
+        "cornell": 52082,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242164,
+        "harvard": 242177,
         "jhu": 1229,
         "mit": 63353,
-        "penn": 156802,
+        "penn": 156804,
         "princeton": 45809,
-        "stanford": 65979,
+        "stanford": 65980,
         "yale": 95988
       }
     },
@@ -215,14 +215,14 @@
         "cornell": {
           "a": 5789,
           "c": 32,
-          "d": 773,
+          "d": 774,
           "e": 46,
           "f": 38,
           "i": null,
           "j": null,
           "k": 28,
           "p": 14482,
-          "t": 30830
+          "t": 30831
         },
         "dartmouth": {
           "a": 532,
@@ -257,7 +257,7 @@
           "i": 140,
           "j": 49,
           "k": 6944,
-          "p": 82914,
+          "p": 82927,
           "t": 134265
         },
         "jhu": {
@@ -287,14 +287,14 @@
         "penn": {
           "a": 7681,
           "c": 129,
-          "d": 3391,
+          "d": 3390,
           "e": 13,
           "f": 15,
           "i": null,
           "j": 1904,
           "k": 8026,
-          "p": 22791,
-          "t": 112468
+          "p": 22792,
+          "t": 112470
         },
         "princeton": {
           "a": 8471,
@@ -310,7 +310,7 @@
         },
         "stanford": {
           "a": 13966,
-          "c": 33,
+          "c": 34,
           "d": 588,
           "e": 34,
           "f": 339,
@@ -338,20 +338,20 @@
         "brown": 17438,
         "chicago": 133649,
         "columbia": 103132,
-        "cornell": 52080,
+        "cornell": 52082,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242164,
+        "harvard": 242177,
         "jhu": 1229,
         "mit": 63353,
-        "penn": 156802,
+        "penn": 156804,
         "princeton": 45809,
-        "stanford": 65979,
+        "stanford": 65980,
         "yale": 95988
       }
     }
   },
-  "generated_at": "2026-12-01T15:03:53.439833+00:00",
+  "generated_at": "2026-12-02T15:04:00.978941+00:00",
   "genre": [
     {
       "org": "brown",
@@ -517,7 +517,7 @@
     },
     {
       "org": "cornell",
-      "total": 52080,
+      "total": 52082,
       "values": [
         {
           "count": 11156,
@@ -679,7 +679,7 @@
     },
     {
       "org": "harvard",
-      "total": 242164,
+      "total": 242177,
       "values": [
         {
           "count": 21223,
@@ -698,7 +698,7 @@
           "term": "the\u0300ses et e\u0301crits acade\u0301miques"
         },
         {
-          "count": 2883,
+          "count": 2884,
           "term": "photographs"
         },
         {
@@ -829,7 +829,7 @@
     },
     {
       "org": "penn",
-      "total": 156802,
+      "total": 156804,
       "values": [
         {
           "count": 3338,
@@ -840,7 +840,7 @@
           "term": "manuscripts, sanskrit"
         },
         {
-          "count": 2706,
+          "count": 2705,
           "term": "scores"
         },
         {
@@ -848,7 +848,7 @@
           "term": "codices (bound manuscripts)"
         },
         {
-          "count": 2494,
+          "count": 2495,
           "term": "manuscripts, american"
         },
         {
@@ -872,7 +872,7 @@
           "term": "manuscripts, european"
         },
         {
-          "count": 1434,
+          "count": 1435,
           "term": "academic theses"
         },
         {
@@ -902,7 +902,7 @@
           "term": "watermarks"
         },
         {
-          "count": 1135,
+          "count": 1134,
           "term": "manuscripts"
         },
         {
@@ -937,7 +937,7 @@
     },
     {
       "org": "stanford",
-      "total": 65979,
+      "total": 65980,
       "values": [
         {
           "count": 1943,
@@ -1046,7 +1046,7 @@
   ],
   "online_link": [
     {
-      "count": 3315,
+      "count": 3318,
       "org": "brown",
       "total": 17438
     },
@@ -1063,7 +1063,7 @@
     {
       "count": 11430,
       "org": "cornell",
-      "total": 52080
+      "total": 52082
     },
     {
       "count": 129,
@@ -1078,7 +1078,7 @@
     {
       "count": 47738,
       "org": "harvard",
-      "total": 242164
+      "total": 242177
     },
     {
       "count": 33,
@@ -1091,9 +1091,9 @@
       "total": 63353
     },
     {
-      "count": 51140,
+      "count": 51142,
       "org": "penn",
-      "total": 156802
+      "total": 156804
     },
     {
       "count": 14674,
@@ -1103,7 +1103,7 @@
     {
       "count": 39820,
       "org": "stanford",
-      "total": 65979
+      "total": 65980
     },
     {
       "count": 95988,
@@ -2489,7 +2489,7 @@
           "decade": 1850
         },
         {
-          "count": 877,
+          "count": 878,
           "decade": 1860
         },
         {
@@ -2505,7 +2505,7 @@
           "decade": 1890
         },
         {
-          "count": 3611,
+          "count": 3612,
           "decade": 1900
         },
         {
@@ -3948,7 +3948,7 @@
           "decade": 1860
         },
         {
-          "count": 4734,
+          "count": 4735,
           "decade": 1870
         },
         {
@@ -4531,7 +4531,7 @@
           "decade": 1690
         },
         {
-          "count": 2167,
+          "count": 2166,
           "decade": 1700
         },
         {
@@ -4567,7 +4567,7 @@
           "decade": 1780
         },
         {
-          "count": 363,
+          "count": 364,
           "decade": 1790
         },
         {
@@ -4595,7 +4595,7 @@
           "decade": 1850
         },
         {
-          "count": 1408,
+          "count": 1409,
           "decade": 1860
         },
         {
@@ -4603,7 +4603,7 @@
           "decade": 1870
         },
         {
-          "count": 1424,
+          "count": 1423,
           "decade": 1880
         },
         {
@@ -4619,7 +4619,7 @@
           "decade": 1910
         },
         {
-          "count": 6294,
+          "count": 6295,
           "decade": 1920
         },
         {
@@ -4643,7 +4643,7 @@
           "decade": 1970
         },
         {
-          "count": 8987,
+          "count": 8988,
           "decade": 1980
         },
         {
@@ -5557,7 +5557,7 @@
           "decade": 1960
         },
         {
-          "count": 4211,
+          "count": 4212,
           "decade": 1970
         },
         {
