@@ -43,8 +43,8 @@
         },
         "columbia": {
           "aggregator": 0,
-          "finding_aid": 4206,
-          "other": 2217,
+          "finding_aid": 4208,
+          "other": 2216,
           "repository": 28,
           "resolver": 7490,
           "vendor": null
@@ -55,7 +55,7 @@
           "other": 5994,
           "repository": null,
           "resolver": 5364,
-          "vendor": 73
+          "vendor": 74
         },
         "dartmouth": {
           "aggregator": 0,
@@ -107,24 +107,24 @@
         },
         "princeton": {
           "aggregator": 0,
-          "finding_aid": 6481,
+          "finding_aid": 6485,
           "other": 313,
           "repository": 0,
-          "resolver": 7873,
+          "resolver": 7875,
           "vendor": 17
         },
         "stanford": {
-          "aggregator": 10723,
+          "aggregator": 10725,
           "finding_aid": 5050,
           "other": 1691,
           "repository": 352,
-          "resolver": 6166,
+          "resolver": 6167,
           "vendor": 21754
         },
         "yale": {
           "aggregator": null,
           "finding_aid": null,
-          "other": 95988,
+          "other": 95989,
           "repository": null,
           "resolver": 5432,
           "vendor": 51
@@ -134,17 +134,17 @@
       "totals": {
         "brown": 17438,
         "chicago": 133649,
-        "columbia": 103132,
-        "cornell": 52082,
+        "columbia": 103133,
+        "cornell": 52083,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242177,
+        "harvard": 242183,
         "jhu": 1229,
         "mit": 63353,
         "penn": 156804,
-        "princeton": 45809,
+        "princeton": 45815,
         "stanford": 65980,
-        "yale": 95988
+        "yale": 95989
       }
     },
     "material_type": {
@@ -209,7 +209,7 @@
           "i": 4383,
           "j": null,
           "k": 1785,
-          "p": 13584,
+          "p": 13585,
           "t": 79458
         },
         "cornell": {
@@ -222,7 +222,7 @@
           "j": null,
           "k": 28,
           "p": 14482,
-          "t": 30831
+          "t": 30832
         },
         "dartmouth": {
           "a": 532,
@@ -257,8 +257,8 @@
           "i": 140,
           "j": 49,
           "k": 6944,
-          "p": 82927,
-          "t": 134265
+          "p": 82932,
+          "t": 134266
         },
         "jhu": {
           "a": 19,
@@ -306,7 +306,7 @@
           "j": 21,
           "k": 441,
           "p": 3823,
-          "t": 30503
+          "t": 30509
         },
         "stanford": {
           "a": 13966,
@@ -321,7 +321,7 @@
           "t": 27680
         },
         "yale": {
-          "a": 7788,
+          "a": 7789,
           "c": 51,
           "d": 1635,
           "e": 45,
@@ -337,21 +337,21 @@
       "totals": {
         "brown": 17438,
         "chicago": 133649,
-        "columbia": 103132,
-        "cornell": 52082,
+        "columbia": 103133,
+        "cornell": 52083,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242177,
+        "harvard": 242183,
         "jhu": 1229,
         "mit": 63353,
         "penn": 156804,
-        "princeton": 45809,
+        "princeton": 45815,
         "stanford": 65980,
-        "yale": 95988
+        "yale": 95989
       }
     }
   },
-  "generated_at": "2026-12-02T15:04:00.978941+00:00",
+  "generated_at": "2026-12-03T15:06:58.967551+00:00",
   "genre": [
     {
       "org": "brown",
@@ -463,7 +463,7 @@
     },
     {
       "org": "columbia",
-      "total": 103132,
+      "total": 103133,
       "values": [
         {
           "count": 16384,
@@ -517,10 +517,10 @@
     },
     {
       "org": "cornell",
-      "total": 52082,
+      "total": 52083,
       "values": [
         {
-          "count": 11156,
+          "count": 11157,
           "term": "academic theses"
         },
         {
@@ -679,10 +679,10 @@
     },
     {
       "org": "harvard",
-      "total": 242177,
+      "total": 242183,
       "values": [
         {
-          "count": 21223,
+          "count": 21224,
           "term": "posters"
         },
         {
@@ -883,10 +883,10 @@
     },
     {
       "org": "princeton",
-      "total": 45809,
+      "total": 45815,
       "values": [
         {
-          "count": 16129,
+          "count": 16131,
           "term": "manuscripts (documents)"
         },
         {
@@ -898,7 +898,7 @@
           "term": "correspondence"
         },
         {
-          "count": 1157,
+          "count": 1158,
           "term": "watermarks"
         },
         {
@@ -918,11 +918,11 @@
           "term": "fire insurance maps"
         },
         {
-          "count": 930,
+          "count": 931,
           "term": "poetry"
         },
         {
-          "count": 903,
+          "count": 904,
           "term": "early works"
         },
         {
@@ -930,7 +930,7 @@
           "term": "autographs"
         },
         {
-          "count": 751,
+          "count": 754,
           "term": "blind tooled bindings"
         }
       ]
@@ -991,7 +991,7 @@
     },
     {
       "org": "yale",
-      "total": 95988,
+      "total": 95989,
       "values": [
         {
           "count": 20534,
@@ -1056,14 +1056,14 @@
       "total": 133649
     },
     {
-      "count": 13921,
+      "count": 13922,
       "org": "columbia",
-      "total": 103132
+      "total": 103133
     },
     {
-      "count": 11430,
+      "count": 11431,
       "org": "cornell",
-      "total": 52082
+      "total": 52083
     },
     {
       "count": 129,
@@ -1078,7 +1078,7 @@
     {
       "count": 47738,
       "org": "harvard",
-      "total": 242177
+      "total": 242183
     },
     {
       "count": 33,
@@ -1096,19 +1096,19 @@
       "total": 156804
     },
     {
-      "count": 14674,
+      "count": 14680,
       "org": "princeton",
-      "total": 45809
+      "total": 45815
     },
     {
-      "count": 39820,
+      "count": 39821,
       "org": "stanford",
       "total": 65980
     },
     {
-      "count": 95988,
+      "count": 95989,
       "org": "yale",
-      "total": 95988
+      "total": 95989
     }
   ],
   "sql": [
@@ -2152,7 +2152,7 @@
           "decade": 1930
         },
         {
-          "count": 9687,
+          "count": 9688,
           "decade": 1940
         },
         {
@@ -2545,7 +2545,7 @@
           "decade": 1990
         },
         {
-          "count": 2580,
+          "count": 2581,
           "decade": 2000
         },
         {
@@ -3968,7 +3968,7 @@
           "decade": 1910
         },
         {
-          "count": 10166,
+          "count": 10167,
           "decade": 1920
         },
         {
@@ -3988,7 +3988,7 @@
           "decade": 1960
         },
         {
-          "count": 7064,
+          "count": 7065,
           "decade": 1970
         },
         {
@@ -4916,7 +4916,7 @@
           "decade": 1360
         },
         {
-          "count": 23,
+          "count": 24,
           "decade": 1370
         },
         {
@@ -4928,7 +4928,7 @@
           "decade": 1390
         },
         {
-          "count": 573,
+          "count": 574,
           "decade": 1400
         },
         {
@@ -5112,7 +5112,7 @@
           "decade": 1850
         },
         {
-          "count": 704,
+          "count": 706,
           "decade": 1860
         },
         {
@@ -5533,7 +5533,7 @@
           "decade": 1900
         },
         {
-          "count": 2915,
+          "count": 2914,
           "decade": 1910
         },
         {
@@ -5545,7 +5545,7 @@
           "decade": 1930
         },
         {
-          "count": 3303,
+          "count": 3304,
           "decade": 1940
         },
         {
@@ -5938,7 +5938,7 @@
           "decade": 1730
         },
         {
-          "count": 345,
+          "count": 346,
           "decade": 1740
         },
         {
