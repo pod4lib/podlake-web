@@ -30,8 +30,8 @@
           "succ": 60046
         },
         "columbia": {
-          "pred": 58738,
-          "succ": 53108
+          "pred": 58740,
+          "succ": 53111
         },
         "cornell": {
           "pred": 62309,
@@ -54,7 +54,7 @@
           "succ": 6402
         },
         "mit": {
-          "pred": 22825,
+          "pred": 22826,
           "succ": 19758
         },
         "penn": {
@@ -62,33 +62,33 @@
           "succ": 43519
         },
         "princeton": {
-          "pred": 47412,
-          "succ": 42670
+          "pred": 47413,
+          "succ": 42671
         },
         "stanford": {
-          "pred": 81480,
-          "succ": 75673
+          "pred": 81483,
+          "succ": 75674
         },
         "yale": {
-          "pred": 59554,
-          "succ": 54555
+          "pred": 59555,
+          "succ": 54556
         }
       },
       "sql": "WITH serial AS (\n  SELECT DISTINCT org, pod_record_id FROM records\n  WHERE field_tag = 'LDR' AND substr(value, 8, 1) = 's'\n)\nSELECT org, 'pred' AS category, count(*) AS n FROM serial\nWHERE (org, pod_record_id) IN (SELECT org, pod_record_id FROM records WHERE field_tag = '780')\nGROUP BY org\nUNION ALL\nSELECT org, 'succ' AS category, count(*) AS n FROM serial\nWHERE (org, pod_record_id) IN (SELECT org, pod_record_id FROM records WHERE field_tag = '785')\nGROUP BY org",
       "totals": {
         "brown": 60424,
         "chicago": 276679,
-        "columbia": 245742,
-        "cornell": 237478,
+        "columbia": 245755,
+        "cornell": 237477,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480785,
+        "harvard": 480788,
         "jhu": 35164,
-        "mit": 52753,
+        "mit": 52754,
         "penn": 175940,
-        "princeton": 161550,
-        "stanford": 370242,
-        "yale": 237538
+        "princeton": 161545,
+        "stanford": 370247,
+        "yale": 237544
       }
     },
     "succession_type": {
@@ -142,11 +142,11 @@
           "8": 52
         },
         "columbia": {
-          "0": 42485,
+          "0": 42486,
           "1": 1238,
           "2": 2052,
           "3": 211,
-          "4": 2061,
+          "4": 2063,
           "5": 166,
           "6": 1033,
           "7": 4001,
@@ -230,7 +230,7 @@
           "8": 67
         },
         "princeton": {
-          "0": 36126,
+          "0": 36127,
           "1": 929,
           "2": 785,
           "3": 77,
@@ -241,18 +241,18 @@
           "8": 72
         },
         "stanford": {
-          "0": 62736,
+          "0": 62737,
           "1": 1588,
           "2": 2999,
           "3": 231,
-          "4": 2312,
-          "5": 157,
+          "4": 2313,
+          "5": 156,
           "6": 1308,
           "7": 4601,
           "8": 71
         },
         "yale": {
-          "0": 44131,
+          "0": 44132,
           "1": 1283,
           "2": 1958,
           "3": 205,
@@ -267,21 +267,21 @@
       "totals": {
         "brown": 60424,
         "chicago": 276679,
-        "columbia": 245742,
-        "cornell": 237478,
+        "columbia": 245755,
+        "cornell": 237477,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480785,
+        "harvard": 480788,
         "jhu": 35164,
-        "mit": 52753,
+        "mit": 52754,
         "penn": 175940,
-        "princeton": 161550,
-        "stanford": 370242,
-        "yale": 237538
+        "princeton": 161545,
+        "stanford": 370247,
+        "yale": 237544
       }
     }
   },
-  "generated_at": "2026-12-04T15:03:58.306388+00:00",
+  "generated_at": "2026-12-05T15:04:45.567225+00:00",
   "sql": [
     {
       "label": "Serials linked to a predecessor / successor",
