@@ -44,7 +44,7 @@
         "columbia": {
           "aggregator": 0,
           "finding_aid": 4208,
-          "other": 2217,
+          "other": 2218,
           "repository": 28,
           "resolver": 7490,
           "vendor": null
@@ -78,7 +78,7 @@
           "finding_aid": null,
           "other": 1744,
           "repository": null,
-          "resolver": 46659,
+          "resolver": 46661,
           "vendor": null
         },
         "jhu": {
@@ -124,7 +124,7 @@
         "yale": {
           "aggregator": null,
           "finding_aid": null,
-          "other": 95992,
+          "other": 95997,
           "repository": null,
           "resolver": 5432,
           "vendor": 51
@@ -138,13 +138,13 @@
         "cornell": 52087,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242180,
+        "harvard": 242189,
         "jhu": 1229,
         "mit": 63353,
         "penn": 156804,
         "princeton": 45820,
         "stanford": 65989,
-        "yale": 95992
+        "yale": 95997
       }
     },
     "material_type": {
@@ -249,15 +249,15 @@
           "t": 29199
         },
         "harvard": {
-          "a": 7809,
-          "c": 733,
+          "a": 7810,
+          "c": 737,
           "d": 8224,
           "e": 41,
           "f": 480,
           "i": 140,
           "j": 49,
           "k": 6944,
-          "p": 82935,
+          "p": 82939,
           "t": 134267
         },
         "jhu": {
@@ -321,14 +321,14 @@
           "t": 27682
         },
         "yale": {
-          "a": 7790,
+          "a": 7794,
           "c": 51,
           "d": 1635,
           "e": 45,
           "f": 1536,
           "i": null,
           "j": 36,
-          "k": 2908,
+          "k": 2909,
           "p": 17749,
           "t": 64179
         }
@@ -341,17 +341,17 @@
         "cornell": 52087,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242180,
+        "harvard": 242189,
         "jhu": 1229,
         "mit": 63353,
         "penn": 156804,
         "princeton": 45820,
         "stanford": 65989,
-        "yale": 95992
+        "yale": 95997
       }
     }
   },
-  "generated_at": "2026-12-07T15:03:01.799411+00:00",
+  "generated_at": "2026-12-08T15:03:20.156866+00:00",
   "genre": [
     {
       "org": "brown",
@@ -470,7 +470,7 @@
           "term": "interviews"
         },
         {
-          "count": 11926,
+          "count": 11928,
           "term": "oral histories (literary works)"
         },
         {
@@ -679,7 +679,7 @@
     },
     {
       "org": "harvard",
-      "total": 242180,
+      "total": 242189,
       "values": [
         {
           "count": 21224,
@@ -698,7 +698,7 @@
           "term": "the\u0300ses et e\u0301crits acade\u0301miques"
         },
         {
-          "count": 2884,
+          "count": 2885,
           "term": "photographs"
         },
         {
@@ -991,7 +991,7 @@
     },
     {
       "org": "yale",
-      "total": 95992,
+      "total": 95997,
       "values": [
         {
           "count": 20535,
@@ -1056,7 +1056,7 @@
       "total": 133649
     },
     {
-      "count": 13923,
+      "count": 13924,
       "org": "columbia",
       "total": 103134
     },
@@ -1076,9 +1076,9 @@
       "total": 49478
     },
     {
-      "count": 47744,
+      "count": 47746,
       "org": "harvard",
-      "total": 242180
+      "total": 242189
     },
     {
       "count": 33,
@@ -1106,9 +1106,9 @@
       "total": 65989
     },
     {
-      "count": 95992,
+      "count": 95997,
       "org": "yale",
-      "total": 95992
+      "total": 95997
     }
   ],
   "sql": [
@@ -2088,7 +2088,7 @@
           "decade": 1770
         },
         {
-          "count": 165,
+          "count": 166,
           "decade": 1780
         },
         {
@@ -2116,7 +2116,7 @@
           "decade": 1840
         },
         {
-          "count": 373,
+          "count": 372,
           "decade": 1850
         },
         {
@@ -2128,7 +2128,7 @@
           "decade": 1870
         },
         {
-          "count": 913,
+          "count": 914,
           "decade": 1880
         },
         {
@@ -2144,7 +2144,7 @@
           "decade": 1910
         },
         {
-          "count": 6427,
+          "count": 6426,
           "decade": 1920
         },
         {
@@ -3936,7 +3936,7 @@
           "decade": 1830
         },
         {
-          "count": 2842,
+          "count": 2843,
           "decade": 1840
         },
         {
@@ -3972,7 +3972,7 @@
           "decade": 1920
         },
         {
-          "count": 14164,
+          "count": 14168,
           "decade": 1930
         },
         {
@@ -3984,11 +3984,11 @@
           "decade": 1950
         },
         {
-          "count": 7103,
+          "count": 7104,
           "decade": 1960
         },
         {
-          "count": 7065,
+          "count": 7066,
           "decade": 1970
         },
         {
@@ -4008,7 +4008,7 @@
           "decade": 2010
         },
         {
-          "count": 2749,
+          "count": 2750,
           "decade": 2020
         }
       ]
@@ -5974,15 +5974,15 @@
           "decade": 1820
         },
         {
-          "count": 947,
+          "count": 948,
           "decade": 1830
         },
         {
-          "count": 1434,
+          "count": 1435,
           "decade": 1840
         },
         {
-          "count": 1466,
+          "count": 1467,
           "decade": 1850
         },
         {
@@ -6014,7 +6014,7 @@
           "decade": 1920
         },
         {
-          "count": 4490,
+          "count": 4491,
           "decade": 1930
         },
         {
