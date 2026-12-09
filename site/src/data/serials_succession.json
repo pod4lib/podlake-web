@@ -46,8 +46,8 @@
           "succ": 52406
         },
         "harvard": {
-          "pred": 100792,
-          "succ": 96180
+          "pred": 100789,
+          "succ": 96177
         },
         "jhu": {
           "pred": 7635,
@@ -58,15 +58,15 @@
           "succ": 19757
         },
         "penn": {
-          "pred": 45849,
-          "succ": 43519
+          "pred": 45850,
+          "succ": 43517
         },
         "princeton": {
-          "pred": 47414,
-          "succ": 42672
+          "pred": 47413,
+          "succ": 42670
         },
         "stanford": {
-          "pred": 81485,
+          "pred": 81489,
           "succ": 75674
         },
         "yale": {
@@ -76,19 +76,19 @@
       },
       "sql": "WITH serial AS (\n  SELECT DISTINCT org, pod_record_id FROM records\n  WHERE field_tag = 'LDR' AND substr(value, 8, 1) = 's'\n)\nSELECT org, 'pred' AS category, count(*) AS n FROM serial\nWHERE (org, pod_record_id) IN (SELECT org, pod_record_id FROM records WHERE field_tag = '780')\nGROUP BY org\nUNION ALL\nSELECT org, 'succ' AS category, count(*) AS n FROM serial\nWHERE (org, pod_record_id) IN (SELECT org, pod_record_id FROM records WHERE field_tag = '785')\nGROUP BY org",
       "totals": {
-        "brown": 60424,
+        "brown": 60425,
         "chicago": 276679,
         "columbia": 245758,
-        "cornell": 237478,
+        "cornell": 237479,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480799,
-        "jhu": 35164,
+        "harvard": 480794,
+        "jhu": 35163,
         "mit": 52743,
-        "penn": 175940,
-        "princeton": 161545,
-        "stanford": 370248,
-        "yale": 237544
+        "penn": 175968,
+        "princeton": 161543,
+        "stanford": 370269,
+        "yale": 237543
       }
     },
     "succession_type": {
@@ -186,7 +186,7 @@
           "8": 40
         },
         "harvard": {
-          "0": 78622,
+          "0": 78619,
           "1": 1944,
           "2": 3502,
           "3": 294,
@@ -226,11 +226,11 @@
           "4": 1885,
           "5": 150,
           "6": 729,
-          "7": 3618,
+          "7": 3616,
           "8": 67
         },
         "princeton": {
-          "0": 36128,
+          "0": 36126,
           "1": 929,
           "2": 785,
           "3": 77,
@@ -265,23 +265,23 @@
       },
       "sql": "WITH serial AS (\n  SELECT DISTINCT org, pod_record_id FROM records\n  WHERE field_tag = 'LDR' AND substr(value, 8, 1) = 's'\n)\nSELECT r.org, r.ind2 AS category, count(DISTINCT r.pod_record_id) AS n\nFROM records r\nJOIN serial USING (org, pod_record_id)\nWHERE r.field_tag = '785' AND r.ind2 IN ('0','1','2','3','4','5','6','7','8')\nGROUP BY r.org, r.ind2",
       "totals": {
-        "brown": 60424,
+        "brown": 60425,
         "chicago": 276679,
         "columbia": 245758,
-        "cornell": 237478,
+        "cornell": 237479,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480799,
-        "jhu": 35164,
+        "harvard": 480794,
+        "jhu": 35163,
         "mit": 52743,
-        "penn": 175940,
-        "princeton": 161545,
-        "stanford": 370248,
-        "yale": 237544
+        "penn": 175968,
+        "princeton": 161543,
+        "stanford": 370269,
+        "yale": 237543
       }
     }
   },
-  "generated_at": "2026-12-08T15:03:20.156866+00:00",
+  "generated_at": "2026-12-09T15:03:58.770536+00:00",
   "sql": [
     {
       "label": "Serials linked to a predecessor / successor",
