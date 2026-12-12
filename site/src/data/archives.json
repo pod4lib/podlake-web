@@ -110,21 +110,21 @@
           "finding_aid": 6493,
           "other": 313,
           "repository": 0,
-          "resolver": 7875,
+          "resolver": 7876,
           "vendor": 17
         },
         "stanford": {
-          "aggregator": 10729,
-          "finding_aid": 5055,
+          "aggregator": 10730,
+          "finding_aid": 5056,
           "other": 1691,
           "repository": 352,
-          "resolver": 6171,
+          "resolver": 6172,
           "vendor": 21754
         },
         "yale": {
           "aggregator": null,
           "finding_aid": null,
-          "other": 96002,
+          "other": 96001,
           "repository": null,
           "resolver": 5432,
           "vendor": 51
@@ -135,16 +135,16 @@
         "brown": 17438,
         "chicago": 133649,
         "columbia": 103146,
-        "cornell": 52087,
+        "cornell": 52088,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242220,
+        "harvard": 242222,
         "jhu": 1229,
         "mit": 63353,
         "penn": 156810,
         "princeton": 45823,
-        "stanford": 65996,
-        "yale": 96002
+        "stanford": 66000,
+        "yale": 96001
       }
     },
     "material_type": {
@@ -213,7 +213,7 @@
           "t": 79470
         },
         "cornell": {
-          "a": 5789,
+          "a": 5790,
           "c": 32,
           "d": 774,
           "e": 46,
@@ -252,13 +252,13 @@
           "a": 7810,
           "c": 740,
           "d": 8226,
-          "e": 41,
+          "e": 42,
           "f": 480,
           "i": 140,
           "j": 49,
           "k": 6944,
           "p": 82963,
-          "t": 134270
+          "t": 134271
         },
         "jhu": {
           "a": 19,
@@ -316,8 +316,8 @@
           "f": 340,
           "i": 12,
           "j": 77,
-          "k": 309,
-          "p": 22810,
+          "k": 310,
+          "p": 22813,
           "t": 27685
         },
         "yale": {
@@ -330,7 +330,7 @@
           "j": 36,
           "k": 2909,
           "p": 17749,
-          "t": 64181
+          "t": 64180
         }
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\nSELECT org, rtype AS category, count(*) AS n FROM arch GROUP BY org, rtype",
@@ -338,20 +338,20 @@
         "brown": 17438,
         "chicago": 133649,
         "columbia": 103146,
-        "cornell": 52087,
+        "cornell": 52088,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242220,
+        "harvard": 242222,
         "jhu": 1229,
         "mit": 63353,
         "penn": 156810,
         "princeton": 45823,
-        "stanford": 65996,
-        "yale": 96002
+        "stanford": 66000,
+        "yale": 96001
       }
     }
   },
-  "generated_at": "2026-12-11T15:06:07.136593+00:00",
+  "generated_at": "2026-12-12T15:07:03.737855+00:00",
   "genre": [
     {
       "org": "brown",
@@ -470,7 +470,7 @@
           "term": "interviews"
         },
         {
-          "count": 11926,
+          "count": 11928,
           "term": "oral histories (literary works)"
         },
         {
@@ -517,7 +517,7 @@
     },
     {
       "org": "cornell",
-      "total": 52087,
+      "total": 52088,
       "values": [
         {
           "count": 11157,
@@ -679,7 +679,7 @@
     },
     {
       "org": "harvard",
-      "total": 242220,
+      "total": 242222,
       "values": [
         {
           "count": 21224,
@@ -690,11 +690,11 @@
           "term": "broadsides"
         },
         {
-          "count": 6916,
+          "count": 6917,
           "term": "academic theses"
         },
         {
-          "count": 4006,
+          "count": 4007,
           "term": "the\u0300ses et e\u0301crits acade\u0301miques"
         },
         {
@@ -706,7 +706,7 @@
           "term": "dissertations"
         },
         {
-          "count": 2246,
+          "count": 2247,
           "term": "academic dissertation"
         },
         {
@@ -722,7 +722,7 @@
           "term": "clippings"
         },
         {
-          "count": 1641,
+          "count": 1642,
           "term": "history"
         },
         {
@@ -922,11 +922,11 @@
           "term": "poetry"
         },
         {
-          "count": 905,
+          "count": 906,
           "term": "early works"
         },
         {
-          "count": 761,
+          "count": 767,
           "term": "blind tooled bindings"
         },
         {
@@ -937,7 +937,7 @@
     },
     {
       "org": "stanford",
-      "total": 65996,
+      "total": 66000,
       "values": [
         {
           "count": 1943,
@@ -976,7 +976,7 @@
           "term": "video tapes"
         },
         {
-          "count": 247,
+          "count": 248,
           "term": "diaries"
         },
         {
@@ -991,14 +991,14 @@
     },
     {
       "org": "yale",
-      "total": 96002,
+      "total": 96001,
       "values": [
         {
           "count": 20535,
           "term": "academic theses"
         },
         {
-          "count": 13303,
+          "count": 13302,
           "term": "manuscripts"
         },
         {
@@ -1034,7 +1034,7 @@
           "term": "photograph albums"
         },
         {
-          "count": 823,
+          "count": 822,
           "term": "annotations"
         },
         {
@@ -1063,7 +1063,7 @@
     {
       "count": 11430,
       "org": "cornell",
-      "total": 52087
+      "total": 52088
     },
     {
       "count": 129,
@@ -1078,7 +1078,7 @@
     {
       "count": 47747,
       "org": "harvard",
-      "total": 242220
+      "total": 242222
     },
     {
       "count": 33,
@@ -1096,19 +1096,19 @@
       "total": 156810
     },
     {
-      "count": 14688,
+      "count": 14689,
       "org": "princeton",
       "total": 45823
     },
     {
-      "count": 39827,
+      "count": 39829,
       "org": "stanford",
-      "total": 65996
+      "total": 66000
     },
     {
-      "count": 96002,
+      "count": 96001,
       "org": "yale",
-      "total": 96002
+      "total": 96001
     }
   ],
   "sql": [
@@ -2477,7 +2477,7 @@
           "decade": 1820
         },
         {
-          "count": 510,
+          "count": 511,
           "decade": 1830
         },
         {
@@ -3984,7 +3984,7 @@
           "decade": 1950
         },
         {
-          "count": 7104,
+          "count": 7105,
           "decade": 1960
         },
         {
@@ -3992,7 +3992,7 @@
           "decade": 1970
         },
         {
-          "count": 6997,
+          "count": 6998,
           "decade": 1980
         },
         {
@@ -5505,7 +5505,7 @@
           "decade": 1830
         },
         {
-          "count": 261,
+          "count": 262,
           "decade": 1840
         },
         {
@@ -5553,7 +5553,7 @@
           "decade": 1950
         },
         {
-          "count": 3863,
+          "count": 3864,
           "decade": 1960
         },
         {
@@ -5573,7 +5573,7 @@
           "decade": 2000
         },
         {
-          "count": 3622,
+          "count": 3623,
           "decade": 2010
         },
         {
@@ -5862,7 +5862,7 @@
           "decade": 1540
         },
         {
-          "count": 116,
+          "count": 115,
           "decade": 1550
         },
         {
