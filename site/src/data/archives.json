@@ -114,17 +114,17 @@
           "vendor": 17
         },
         "stanford": {
-          "aggregator": 10730,
-          "finding_aid": 5056,
+          "aggregator": 10731,
+          "finding_aid": 5057,
           "other": 1691,
           "repository": 352,
-          "resolver": 6172,
+          "resolver": 6173,
           "vendor": 21754
         },
         "yale": {
           "aggregator": null,
           "finding_aid": null,
-          "other": 96001,
+          "other": 96005,
           "repository": null,
           "resolver": 5432,
           "vendor": 51
@@ -142,9 +142,9 @@
         "jhu": 1229,
         "mit": 63353,
         "penn": 156810,
-        "princeton": 45823,
-        "stanford": 66000,
-        "yale": 96001
+        "princeton": 45827,
+        "stanford": 66001,
+        "yale": 96005
       }
     },
     "material_type": {
@@ -306,7 +306,7 @@
           "j": 21,
           "k": 441,
           "p": 3822,
-          "t": 30517
+          "t": 30521
         },
         "stanford": {
           "a": 13966,
@@ -317,7 +317,7 @@
           "i": 12,
           "j": 77,
           "k": 310,
-          "p": 22813,
+          "p": 22814,
           "t": 27685
         },
         "yale": {
@@ -330,7 +330,7 @@
           "j": 36,
           "k": 2909,
           "p": 17749,
-          "t": 64180
+          "t": 64184
         }
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\nSELECT org, rtype AS category, count(*) AS n FROM arch GROUP BY org, rtype",
@@ -345,13 +345,13 @@
         "jhu": 1229,
         "mit": 63353,
         "penn": 156810,
-        "princeton": 45823,
-        "stanford": 66000,
-        "yale": 96001
+        "princeton": 45827,
+        "stanford": 66001,
+        "yale": 96005
       }
     }
   },
-  "generated_at": "2026-12-12T15:07:03.737855+00:00",
+  "generated_at": "2026-12-13T15:03:08.433111+00:00",
   "genre": [
     {
       "org": "brown",
@@ -556,7 +556,7 @@
           "term": "account books"
         },
         {
-          "count": 391,
+          "count": 392,
           "term": "diaries"
         },
         {
@@ -883,10 +883,10 @@
     },
     {
       "org": "princeton",
-      "total": 45823,
+      "total": 45827,
       "values": [
         {
-          "count": 16131,
+          "count": 16132,
           "term": "manuscripts (documents)"
         },
         {
@@ -898,7 +898,7 @@
           "term": "correspondence"
         },
         {
-          "count": 1161,
+          "count": 1162,
           "term": "watermarks"
         },
         {
@@ -937,7 +937,7 @@
     },
     {
       "org": "stanford",
-      "total": 66000,
+      "total": 66001,
       "values": [
         {
           "count": 1943,
@@ -980,7 +980,7 @@
           "term": "diaries"
         },
         {
-          "count": 228,
+          "count": 229,
           "term": "ephemera"
         },
         {
@@ -991,14 +991,14 @@
     },
     {
       "org": "yale",
-      "total": 96001,
+      "total": 96005,
       "values": [
         {
           "count": 20535,
           "term": "academic theses"
         },
         {
-          "count": 13302,
+          "count": 13306,
           "term": "manuscripts"
         },
         {
@@ -1034,7 +1034,7 @@
           "term": "photograph albums"
         },
         {
-          "count": 822,
+          "count": 826,
           "term": "annotations"
         },
         {
@@ -1098,17 +1098,17 @@
     {
       "count": 14689,
       "org": "princeton",
-      "total": 45823
+      "total": 45827
     },
     {
-      "count": 39829,
+      "count": 39830,
       "org": "stanford",
-      "total": 66000
+      "total": 66001
     },
     {
-      "count": 96001,
+      "count": 96005,
       "org": "yale",
-      "total": 96001
+      "total": 96005
     }
   ],
   "sql": [
@@ -4992,7 +4992,7 @@
           "decade": 1550
         },
         {
-          "count": 72,
+          "count": 73,
           "decade": 1560
         },
         {
@@ -5120,7 +5120,7 @@
           "decade": 1870
         },
         {
-          "count": 809,
+          "count": 810,
           "decade": 1880
         },
         {
@@ -5140,7 +5140,7 @@
           "decade": 1920
         },
         {
-          "count": 1264,
+          "count": 1265,
           "decade": 1930
         },
         {
@@ -5489,7 +5489,7 @@
           "decade": 1790
         },
         {
-          "count": 140,
+          "count": 141,
           "decade": 1800
         },
         {
@@ -5862,7 +5862,7 @@
           "decade": 1540
         },
         {
-          "count": 115,
+          "count": 116,
           "decade": 1550
         },
         {
@@ -5870,7 +5870,7 @@
           "decade": 1560
         },
         {
-          "count": 88,
+          "count": 89,
           "decade": 1570
         },
         {
@@ -5894,7 +5894,7 @@
           "decade": 1620
         },
         {
-          "count": 109,
+          "count": 110,
           "decade": 1630
         },
         {
@@ -5914,7 +5914,7 @@
           "decade": 1670
         },
         {
-          "count": 219,
+          "count": 220,
           "decade": 1680
         },
         {

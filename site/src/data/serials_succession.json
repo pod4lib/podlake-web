@@ -30,7 +30,7 @@
           "succ": 60046
         },
         "columbia": {
-          "pred": 58741,
+          "pred": 58743,
           "succ": 53111
         },
         "cornell": {
@@ -66,19 +66,19 @@
           "succ": 42667
         },
         "stanford": {
-          "pred": 81491,
-          "succ": 75679
+          "pred": 81492,
+          "succ": 75680
         },
         "yale": {
-          "pred": 59553,
-          "succ": 54555
+          "pred": 59554,
+          "succ": 54556
         }
       },
       "sql": "WITH serial AS (\n  SELECT DISTINCT org, pod_record_id FROM records\n  WHERE field_tag = 'LDR' AND substr(value, 8, 1) = 's'\n)\nSELECT org, 'pred' AS category, count(*) AS n FROM serial\nWHERE (org, pod_record_id) IN (SELECT org, pod_record_id FROM records WHERE field_tag = '780')\nGROUP BY org\nUNION ALL\nSELECT org, 'succ' AS category, count(*) AS n FROM serial\nWHERE (org, pod_record_id) IN (SELECT org, pod_record_id FROM records WHERE field_tag = '785')\nGROUP BY org",
       "totals": {
         "brown": 60426,
         "chicago": 276679,
-        "columbia": 245611,
+        "columbia": 245613,
         "cornell": 237481,
         "dartmouth": 34753,
         "duke": 491333,
@@ -86,8 +86,8 @@
         "jhu": 35164,
         "mit": 52743,
         "penn": 175968,
-        "princeton": 161555,
-        "stanford": 370283,
+        "princeton": 161557,
+        "stanford": 370292,
         "yale": 237541
       }
     },
@@ -241,7 +241,7 @@
           "8": 72
         },
         "stanford": {
-          "0": 62742,
+          "0": 62743,
           "1": 1588,
           "2": 2998,
           "3": 231,
@@ -252,7 +252,7 @@
           "8": 71
         },
         "yale": {
-          "0": 44131,
+          "0": 44132,
           "1": 1283,
           "2": 1958,
           "3": 205,
@@ -267,7 +267,7 @@
       "totals": {
         "brown": 60426,
         "chicago": 276679,
-        "columbia": 245611,
+        "columbia": 245613,
         "cornell": 237481,
         "dartmouth": 34753,
         "duke": 491333,
@@ -275,13 +275,13 @@
         "jhu": 35164,
         "mit": 52743,
         "penn": 175968,
-        "princeton": 161555,
-        "stanford": 370283,
+        "princeton": 161557,
+        "stanford": 370292,
         "yale": 237541
       }
     }
   },
-  "generated_at": "2026-12-12T15:07:03.737855+00:00",
+  "generated_at": "2026-12-13T15:03:08.433111+00:00",
   "sql": [
     {
       "label": "Serials linked to a predecessor / successor",
