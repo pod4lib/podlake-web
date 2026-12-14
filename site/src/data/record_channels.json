@@ -659,7 +659,7 @@
           "DRB": 0,
           "EG-CALB": 0,
           "EXLCZ": 0,
-          "FR-PAAMA": 808,
+          "FR-PAAMA": 811,
           "FRPJT": 0,
           "GIS": 0,
           "GOBI": 0,
@@ -958,7 +958,7 @@
           "COTSENDB": 0,
           "CST": 237460,
           "CST-H": 46556,
-          "CSTRLIN": 1588699,
+          "CSTRLIN": 1588662,
           "CTY": 16749,
           "CTY-L": 2525,
           "CULASPACE": 0,
@@ -997,9 +997,9 @@
           "NNCORM": 0,
           "OCLCCM-CC": 0,
           "OCLCCM-OWNED": 0,
-          "OCOLC": 1276303,
-          "OCOLC-I": 5847087,
-          "OCOLC-M": 8448294,
+          "OCOLC": 1276098,
+          "OCOLC-I": 5847047,
+          "OCOLC-M": 8448843,
           "POOF1": 0,
           "POOF2": null,
           "PQKB": null,
@@ -1011,7 +1011,7 @@
           "PUVOYAGERBIBID": null,
           "RPB": 990,
           "SFX": null,
-          "SIRSI": 9185453,
+          "SIRSI": 9185412,
           "SSID": null,
           "TEMPOCO": 0,
           "TOE": 422532,
@@ -1036,7 +1036,7 @@
           "CST": 4728,
           "CST-H": 593,
           "CSTRLIN": 1562863,
-          "CTY": 6926978,
+          "CTY": 6926980,
           "CTY-L": 122996,
           "CULASPACE": 0,
           "DGPO": null,
@@ -1074,7 +1074,7 @@
           "NNCORM": 0,
           "OCLCCM-CC": 0,
           "OCLCCM-OWNED": 0,
-          "OCOLC": 6599062,
+          "OCOLC": 6599064,
           "OCOLC-I": 0,
           "OCOLC-M": 0,
           "POOF1": 0,
@@ -1122,16 +1122,16 @@
         "dartmouth": 1701373,
         "duke": 8957886,
         "harvard": 14072561,
-        "jhu": 1721126,
+        "jhu": 1721297,
         "mit": 1447417,
         "penn": 7711763,
-        "princeton": 6319431,
-        "stanford": 10279173,
-        "yale": 7065030
+        "princeton": 6319549,
+        "stanford": 10279174,
+        "yale": 7065033
       }
     }
   },
-  "generated_at": "2026-12-13T15:03:08.433111+00:00",
+  "generated_at": "2026-12-14T15:02:32.238036+00:00",
   "per_org": [
     {
       "counts": {
@@ -1276,7 +1276,7 @@
     {
       "counts": {
         "alma_cz": 0,
-        "any_system": 1719427,
+        "any_system": 1719430,
         "local_system": 1650997,
         "oclc": 1509176,
         "pod_system": 40,
@@ -1284,14 +1284,14 @@
       },
       "coverage": {
         "alma_cz": 0.0,
-        "any_system": 0.999,
-        "local_system": 0.9593,
-        "oclc": 0.8769,
+        "any_system": 0.9989,
+        "local_system": 0.9592,
+        "oclc": 0.8768,
         "pod_system": 0.0,
         "rlin": 0.1928
       },
       "org": "jhu",
-      "records": 1721126
+      "records": 1721297
     },
     {
       "counts": {
@@ -1336,7 +1336,7 @@
     {
       "counts": {
         "alma_cz": null,
-        "any_system": 6268204,
+        "any_system": 6268321,
         "local_system": 5668506,
         "oclc": 6090114,
         "pod_system": 110461,
@@ -1351,34 +1351,34 @@
         "rlin": 0.2991
       },
       "org": "princeton",
-      "records": 6319431
+      "records": 6319549
     },
     {
       "counts": {
         "alma_cz": null,
-        "any_system": 10192848,
-        "local_system": 9185474,
-        "oclc": 9360607,
+        "any_system": 10193117,
+        "local_system": 9185433,
+        "oclc": 9360878,
         "pod_system": 124392,
-        "rlin": 1588699
+        "rlin": 1588662
       },
       "coverage": {
         "alma_cz": null,
         "any_system": 0.9916,
         "local_system": 0.8936,
-        "oclc": 0.9106,
+        "oclc": 0.9107,
         "pod_system": 0.0121,
         "rlin": 0.1546
       },
       "org": "stanford",
-      "records": 10279173
+      "records": 10279174
     },
     {
       "counts": {
         "alma_cz": 0,
-        "any_system": 7060785,
-        "local_system": 7049903,
-        "oclc": 6599062,
+        "any_system": 7060787,
+        "local_system": 7049905,
+        "oclc": 6599064,
         "pod_system": 24534,
         "rlin": 1562863
       },
@@ -1391,7 +1391,7 @@
         "rlin": 0.2212
       },
       "org": "yale",
-      "records": 7065030
+      "records": 7065033
     }
   ],
   "sql": [
