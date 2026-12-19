@@ -30,12 +30,12 @@
           "succ": 60046
         },
         "columbia": {
-          "pred": 58746,
+          "pred": 58747,
           "succ": 53113
         },
         "cornell": {
           "pred": 62309,
-          "succ": 56242
+          "succ": 56243
         },
         "dartmouth": {
           "pred": 8339,
@@ -46,8 +46,8 @@
           "succ": 52406
         },
         "harvard": {
-          "pred": 100692,
-          "succ": 96095
+          "pred": 100693,
+          "succ": 96096
         },
         "jhu": {
           "pred": 7631,
@@ -62,12 +62,12 @@
           "succ": 43519
         },
         "princeton": {
-          "pred": 47418,
-          "succ": 42666
+          "pred": 47420,
+          "succ": 42667
         },
         "stanford": {
-          "pred": 81494,
-          "succ": 75680
+          "pred": 81495,
+          "succ": 75682
         },
         "yale": {
           "pred": 59551,
@@ -78,16 +78,16 @@
       "totals": {
         "brown": 60425,
         "chicago": 276679,
-        "columbia": 245618,
+        "columbia": 245639,
         "cornell": 237480,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480540,
+        "harvard": 480544,
         "jhu": 35157,
         "mit": 52743,
         "penn": 176007,
-        "princeton": 161564,
-        "stanford": 370310,
+        "princeton": 161562,
+        "stanford": 370319,
         "yale": 237538
       }
     },
@@ -153,7 +153,7 @@
           "8": 115
         },
         "cornell": {
-          "0": 43937,
+          "0": 43938,
           "1": 1178,
           "2": 3747,
           "3": 487,
@@ -186,7 +186,7 @@
           "8": 40
         },
         "harvard": {
-          "0": 78555,
+          "0": 78556,
           "1": 1940,
           "2": 3497,
           "3": 293,
@@ -230,7 +230,7 @@
           "8": 67
         },
         "princeton": {
-          "0": 36126,
+          "0": 36127,
           "1": 929,
           "2": 784,
           "3": 77,
@@ -241,7 +241,7 @@
           "8": 72
         },
         "stanford": {
-          "0": 62743,
+          "0": 62745,
           "1": 1588,
           "2": 2998,
           "3": 231,
@@ -267,21 +267,21 @@
       "totals": {
         "brown": 60425,
         "chicago": 276679,
-        "columbia": 245618,
+        "columbia": 245639,
         "cornell": 237480,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480540,
+        "harvard": 480544,
         "jhu": 35157,
         "mit": 52743,
         "penn": 176007,
-        "princeton": 161564,
-        "stanford": 370310,
+        "princeton": 161562,
+        "stanford": 370319,
         "yale": 237538
       }
     }
   },
-  "generated_at": "2026-12-18T15:02:47.585350+00:00",
+  "generated_at": "2026-12-19T15:02:57.834773+00:00",
   "sql": [
     {
       "label": "Serials linked to a predecessor / successor",
