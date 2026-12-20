@@ -30,7 +30,7 @@
           "succ": 60046
         },
         "columbia": {
-          "pred": 58747,
+          "pred": 58748,
           "succ": 53113
         },
         "cornell": {
@@ -54,7 +54,7 @@
           "succ": 6402
         },
         "mit": {
-          "pred": 22818,
+          "pred": 22819,
           "succ": 19757
         },
         "penn": {
@@ -63,10 +63,10 @@
         },
         "princeton": {
           "pred": 47420,
-          "succ": 42667
+          "succ": 42668
         },
         "stanford": {
-          "pred": 81495,
+          "pred": 81497,
           "succ": 75682
         },
         "yale": {
@@ -78,16 +78,16 @@
       "totals": {
         "brown": 60425,
         "chicago": 276679,
-        "columbia": 245639,
+        "columbia": 245641,
         "cornell": 237480,
         "dartmouth": 34753,
         "duke": 491333,
         "harvard": 480544,
-        "jhu": 35157,
-        "mit": 52743,
+        "jhu": 35156,
+        "mit": 52744,
         "penn": 176007,
-        "princeton": 161562,
-        "stanford": 370319,
+        "princeton": 161564,
+        "stanford": 370324,
         "yale": 237538
       }
     },
@@ -234,14 +234,14 @@
           "1": 929,
           "2": 784,
           "3": 77,
-          "4": 1188,
+          "4": 1189,
           "5": 84,
           "6": 857,
           "7": 2708,
           "8": 72
         },
         "stanford": {
-          "0": 62745,
+          "0": 62744,
           "1": 1588,
           "2": 2998,
           "3": 231,
@@ -267,21 +267,21 @@
       "totals": {
         "brown": 60425,
         "chicago": 276679,
-        "columbia": 245639,
+        "columbia": 245641,
         "cornell": 237480,
         "dartmouth": 34753,
         "duke": 491333,
         "harvard": 480544,
-        "jhu": 35157,
-        "mit": 52743,
+        "jhu": 35156,
+        "mit": 52744,
         "penn": 176007,
-        "princeton": 161562,
-        "stanford": 370319,
+        "princeton": 161564,
+        "stanford": 370324,
         "yale": 237538
       }
     }
   },
-  "generated_at": "2026-12-19T15:02:57.834773+00:00",
+  "generated_at": "2026-12-20T15:02:31.111742+00:00",
   "sql": [
     {
       "label": "Serials linked to a predecessor / successor",
