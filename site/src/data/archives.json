@@ -29,7 +29,7 @@
           "aggregator": 0,
           "finding_aid": 0,
           "other": 2362,
-          "repository": 107,
+          "repository": 108,
           "resolver": null,
           "vendor": 863
         },
@@ -52,7 +52,7 @@
         "cornell": {
           "aggregator": 0,
           "finding_aid": null,
-          "other": 5992,
+          "other": 5995,
           "repository": null,
           "resolver": 5364,
           "vendor": 74
@@ -99,10 +99,10 @@
         },
         "penn": {
           "aggregator": 0,
-          "finding_aid": 36528,
-          "other": 991,
+          "finding_aid": 36530,
+          "other": 992,
           "repository": 8912,
-          "resolver": 5997,
+          "resolver": 1983,
           "vendor": 21
         },
         "princeton": {
@@ -110,7 +110,7 @@
           "finding_aid": 6496,
           "other": 305,
           "repository": 0,
-          "resolver": 7877,
+          "resolver": 7879,
           "vendor": 11
         },
         "stanford": {
@@ -132,17 +132,17 @@
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\n, links AS (\n  SELECT a.org, r.pod_record_id,\n         regexp_extract(lower(r.value), 'https?://([^/]+)', 1) AS host\n  FROM arch a JOIN records r USING (org, pod_record_id)\n  WHERE r.field_tag = '856' AND r.subfield_code = 'u' AND r.value LIKE 'http%'\n)\nSELECT org,\n  CASE\n    WHEN regexp_matches(host, 'findingaid|archives') THEN 'finding_aid'\n    WHEN host IN ('oac.cdlib.org','www.oac.cdlib.org')\n         OR regexp_matches(host, 'archivegrid|snaccooperative') THEN 'aggregator'\n    WHEN regexp_matches(host, '^(nrs|arks|purl|hdl|handle)\\.')\n         OR regexp_matches(host, 'doi\\.org$') THEN 'resolver'\n    WHEN regexp_matches(host, 'proquest|amdigital|gale|jstor|e-enlightenment')\n         THEN 'vendor'\n    WHEN regexp_matches(host, 'colenda|digital|repository|dspace|fedora|idn\\.duke')\n         THEN 'repository'\n    ELSE 'other'\n  END AS category,\n  count(DISTINCT pod_record_id) AS n\nFROM links GROUP BY org, category",
       "totals": {
-        "brown": 17447,
+        "brown": 17450,
         "chicago": 133649,
         "columbia": 103149,
-        "cornell": 52091,
+        "cornell": 52094,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242272,
+        "harvard": 242292,
         "jhu": 1227,
         "mit": 63354,
-        "penn": 156842,
-        "princeton": 45843,
+        "penn": 156851,
+        "princeton": 45844,
         "stanford": 66011,
         "yale": 96008
       }
@@ -186,7 +186,7 @@
           "j": null,
           "k": 169,
           "p": 986,
-          "t": 15675
+          "t": 15678
         },
         "chicago": {
           "a": 15020,
@@ -221,7 +221,7 @@
           "i": null,
           "j": null,
           "k": 28,
-          "p": 14485,
+          "p": 14488,
           "t": 30836
         },
         "dartmouth": {
@@ -249,7 +249,7 @@
           "t": 29199
         },
         "harvard": {
-          "a": 7810,
+          "a": 7811,
           "c": 741,
           "d": 8226,
           "e": 42,
@@ -257,8 +257,8 @@
           "i": 140,
           "j": 49,
           "k": 6944,
-          "p": 82999,
-          "t": 134284
+          "p": 83016,
+          "t": 134286
         },
         "jhu": {
           "a": 19,
@@ -294,7 +294,7 @@
           "j": 1904,
           "k": 8026,
           "p": 22806,
-          "t": 112492
+          "t": 112501
         },
         "princeton": {
           "a": 8473,
@@ -306,7 +306,7 @@
           "j": 21,
           "k": 442,
           "p": 3822,
-          "t": 30529
+          "t": 30530
         },
         "stanford": {
           "a": 13966,
@@ -335,27 +335,27 @@
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\nSELECT org, rtype AS category, count(*) AS n FROM arch GROUP BY org, rtype",
       "totals": {
-        "brown": 17447,
+        "brown": 17450,
         "chicago": 133649,
         "columbia": 103149,
-        "cornell": 52091,
+        "cornell": 52094,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242272,
+        "harvard": 242292,
         "jhu": 1227,
         "mit": 63354,
-        "penn": 156842,
-        "princeton": 45843,
+        "penn": 156851,
+        "princeton": 45844,
         "stanford": 66011,
         "yale": 96008
       }
     }
   },
-  "generated_at": "2026-12-22T15:02:44.553233+00:00",
+  "generated_at": "2026-12-23T15:56:17.593640+00:00",
   "genre": [
     {
       "org": "brown",
-      "total": 17447,
+      "total": 17450,
       "values": [
         {
           "count": 2081,
@@ -517,7 +517,7 @@
     },
     {
       "org": "cornell",
-      "total": 52091,
+      "total": 52094,
       "values": [
         {
           "count": 11159,
@@ -679,7 +679,7 @@
     },
     {
       "org": "harvard",
-      "total": 242272,
+      "total": 242292,
       "values": [
         {
           "count": 21224,
@@ -690,11 +690,11 @@
           "term": "broadsides"
         },
         {
-          "count": 6919,
+          "count": 6921,
           "term": "academic theses"
         },
         {
-          "count": 4009,
+          "count": 4011,
           "term": "the\u0300ses et e\u0301crits acade\u0301miques"
         },
         {
@@ -702,11 +702,11 @@
           "term": "photographs"
         },
         {
-          "count": 2280,
+          "count": 2282,
           "term": "dissertations"
         },
         {
-          "count": 2247,
+          "count": 2248,
           "term": "academic dissertation"
         },
         {
@@ -722,7 +722,7 @@
           "term": "clippings"
         },
         {
-          "count": 1642,
+          "count": 1643,
           "term": "history"
         },
         {
@@ -829,7 +829,7 @@
     },
     {
       "org": "penn",
-      "total": 156842,
+      "total": 156851,
       "values": [
         {
           "count": 3344,
@@ -844,7 +844,7 @@
           "term": "scores"
         },
         {
-          "count": 2644,
+          "count": 2649,
           "term": "codices (bound manuscripts)"
         },
         {
@@ -872,25 +872,25 @@
           "term": "manuscripts, european"
         },
         {
-          "count": 1435,
+          "count": 1439,
           "term": "academic theses"
         },
         {
-          "count": 1305,
+          "count": 1306,
           "term": "manuscripts, renaissance"
         }
       ]
     },
     {
       "org": "princeton",
-      "total": 45843,
+      "total": 45844,
       "values": [
         {
           "count": 16134,
           "term": "manuscripts (documents)"
         },
         {
-          "count": 5617,
+          "count": 5615,
           "term": "manuscripts, arabic"
         },
         {
@@ -898,7 +898,7 @@
           "term": "correspondence"
         },
         {
-          "count": 1163,
+          "count": 1164,
           "term": "watermarks"
         },
         {
@@ -922,7 +922,7 @@
           "term": "poetry"
         },
         {
-          "count": 908,
+          "count": 909,
           "term": "early works"
         },
         {
@@ -980,7 +980,7 @@
           "term": "diaries"
         },
         {
-          "count": 230,
+          "count": 229,
           "term": "ephemera"
         },
         {
@@ -1048,7 +1048,7 @@
     {
       "count": 3317,
       "org": "brown",
-      "total": 17447
+      "total": 17450
     },
     {
       "count": 97031,
@@ -1061,9 +1061,9 @@
       "total": 103149
     },
     {
-      "count": 11430,
+      "count": 11433,
       "org": "cornell",
-      "total": 52091
+      "total": 52094
     },
     {
       "count": 129,
@@ -1078,7 +1078,7 @@
     {
       "count": 47750,
       "org": "harvard",
-      "total": 242272
+      "total": 242292
     },
     {
       "count": 33,
@@ -1091,14 +1091,14 @@
       "total": 63354
     },
     {
-      "count": 51165,
+      "count": 47154,
       "org": "penn",
-      "total": 156842
+      "total": 156851
     },
     {
-      "count": 14681,
+      "count": 14683,
       "org": "princeton",
-      "total": 45843
+      "total": 45844
     },
     {
       "count": 39843,
@@ -1258,7 +1258,7 @@
           "decade": 1670
         },
         {
-          "count": 18,
+          "count": 19,
           "decade": 1680
         },
         {
@@ -1286,7 +1286,7 @@
           "decade": 1740
         },
         {
-          "count": 56,
+          "count": 57,
           "decade": 1750
         },
         {
@@ -1294,7 +1294,7 @@
           "decade": 1760
         },
         {
-          "count": 119,
+          "count": 120,
           "decade": 1770
         },
         {
@@ -2513,7 +2513,7 @@
           "decade": 1910
         },
         {
-          "count": 2145,
+          "count": 2146,
           "decade": 1920
         },
         {
@@ -2525,7 +2525,7 @@
           "decade": 1940
         },
         {
-          "count": 3321,
+          "count": 3322,
           "decade": 1950
         },
         {
@@ -2553,7 +2553,7 @@
           "decade": 2010
         },
         {
-          "count": 557,
+          "count": 558,
           "decade": 2020
         }
       ]
@@ -3964,7 +3964,7 @@
           "decade": 1900
         },
         {
-          "count": 13029,
+          "count": 13028,
           "decade": 1910
         },
         {
@@ -3996,11 +3996,11 @@
           "decade": 1980
         },
         {
-          "count": 11483,
+          "count": 11484,
           "decade": 1990
         },
         {
-          "count": 10586,
+          "count": 10587,
           "decade": 2000
         },
         {
@@ -4463,7 +4463,7 @@
           "decade": 1510
         },
         {
-          "count": 61,
+          "count": 62,
           "decade": 1520
         },
         {
@@ -4555,7 +4555,7 @@
           "decade": 1740
         },
         {
-          "count": 444,
+          "count": 445,
           "decade": 1750
         },
         {
@@ -4567,7 +4567,7 @@
           "decade": 1770
         },
         {
-          "count": 406,
+          "count": 407,
           "decade": 1780
         },
         {
@@ -4591,7 +4591,7 @@
           "decade": 1830
         },
         {
-          "count": 912,
+          "count": 913,
           "decade": 1840
         },
         {
@@ -4607,7 +4607,7 @@
           "decade": 1870
         },
         {
-          "count": 1426,
+          "count": 1427,
           "decade": 1880
         },
         {
@@ -4615,7 +4615,7 @@
           "decade": 1890
         },
         {
-          "count": 3657,
+          "count": 3658,
           "decade": 1900
         },
         {
@@ -4643,7 +4643,7 @@
           "decade": 1960
         },
         {
-          "count": 12019,
+          "count": 12020,
           "decade": 1970
         },
         {
@@ -4655,11 +4655,11 @@
           "decade": 1990
         },
         {
-          "count": 17097,
+          "count": 17099,
           "decade": 2000
         },
         {
-          "count": 9316,
+          "count": 9317,
           "decade": 2010
         },
         {
@@ -5072,7 +5072,7 @@
           "decade": 1740
         },
         {
-          "count": 299,
+          "count": 300,
           "decade": 1750
         },
         {
