@@ -44,7 +44,7 @@
         "columbia": {
           "aggregator": 0,
           "finding_aid": 4216,
-          "other": 2238,
+          "other": 2234,
           "repository": 28,
           "resolver": 7489,
           "vendor": null
@@ -54,7 +54,7 @@
           "finding_aid": null,
           "other": 5995,
           "repository": null,
-          "resolver": 5364,
+          "resolver": 5363,
           "vendor": 74
         },
         "dartmouth": {
@@ -110,7 +110,7 @@
           "finding_aid": 6496,
           "other": 305,
           "repository": 0,
-          "resolver": 7879,
+          "resolver": 7881,
           "vendor": 11
         },
         "stanford": {
@@ -132,17 +132,17 @@
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\n, links AS (\n  SELECT a.org, r.pod_record_id,\n         regexp_extract(lower(r.value), 'https?://([^/]+)', 1) AS host\n  FROM arch a JOIN records r USING (org, pod_record_id)\n  WHERE r.field_tag = '856' AND r.subfield_code = 'u' AND r.value LIKE 'http%'\n)\nSELECT org,\n  CASE\n    WHEN regexp_matches(host, 'findingaid|archives') THEN 'finding_aid'\n    WHEN host IN ('oac.cdlib.org','www.oac.cdlib.org')\n         OR regexp_matches(host, 'archivegrid|snaccooperative') THEN 'aggregator'\n    WHEN regexp_matches(host, '^(nrs|arks|purl|hdl|handle)\\.')\n         OR regexp_matches(host, 'doi\\.org$') THEN 'resolver'\n    WHEN regexp_matches(host, 'proquest|amdigital|gale|jstor|e-enlightenment')\n         THEN 'vendor'\n    WHEN regexp_matches(host, 'colenda|digital|repository|dspace|fedora|idn\\.duke')\n         THEN 'repository'\n    ELSE 'other'\n  END AS category,\n  count(DISTINCT pod_record_id) AS n\nFROM links GROUP BY org, category",
       "totals": {
-        "brown": 17450,
+        "brown": 17451,
         "chicago": 133649,
-        "columbia": 103149,
-        "cornell": 52094,
+        "columbia": 103145,
+        "cornell": 52093,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242292,
+        "harvard": 242304,
         "jhu": 1227,
         "mit": 63354,
         "penn": 156851,
-        "princeton": 45844,
+        "princeton": 45849,
         "stanford": 66011,
         "yale": 96008
       }
@@ -185,7 +185,7 @@
           "i": null,
           "j": null,
           "k": 169,
-          "p": 986,
+          "p": 987,
           "t": 15678
         },
         "chicago": {
@@ -209,8 +209,8 @@
           "i": 4383,
           "j": null,
           "k": 1785,
-          "p": 13590,
-          "t": 79469
+          "p": 13588,
+          "t": 79467
         },
         "cornell": {
           "a": 5790,
@@ -222,7 +222,7 @@
           "j": null,
           "k": 28,
           "p": 14488,
-          "t": 30836
+          "t": 30835
         },
         "dartmouth": {
           "a": 532,
@@ -249,16 +249,16 @@
           "t": 29199
         },
         "harvard": {
-          "a": 7811,
-          "c": 741,
+          "a": 7812,
+          "c": 742,
           "d": 8226,
           "e": 42,
           "f": 480,
           "i": 140,
           "j": 49,
           "k": 6944,
-          "p": 83016,
-          "t": 134286
+          "p": 83025,
+          "t": 134287
         },
         "jhu": {
           "a": 19,
@@ -297,7 +297,7 @@
           "t": 112501
         },
         "princeton": {
-          "a": 8473,
+          "a": 8474,
           "c": 76,
           "d": 1336,
           "e": 981,
@@ -305,8 +305,8 @@
           "i": null,
           "j": 21,
           "k": 442,
-          "p": 3822,
-          "t": 30530
+          "p": 3823,
+          "t": 30533
         },
         "stanford": {
           "a": 13966,
@@ -335,27 +335,27 @@
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\nSELECT org, rtype AS category, count(*) AS n FROM arch GROUP BY org, rtype",
       "totals": {
-        "brown": 17450,
+        "brown": 17451,
         "chicago": 133649,
-        "columbia": 103149,
-        "cornell": 52094,
+        "columbia": 103145,
+        "cornell": 52093,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242292,
+        "harvard": 242304,
         "jhu": 1227,
         "mit": 63354,
         "penn": 156851,
-        "princeton": 45844,
+        "princeton": 45849,
         "stanford": 66011,
         "yale": 96008
       }
     }
   },
-  "generated_at": "2026-12-23T15:56:17.593640+00:00",
+  "generated_at": "2026-12-24T15:02:40.036835+00:00",
   "genre": [
     {
       "org": "brown",
-      "total": 17450,
+      "total": 17451,
       "values": [
         {
           "count": 2081,
@@ -463,7 +463,7 @@
     },
     {
       "org": "columbia",
-      "total": 103149,
+      "total": 103145,
       "values": [
         {
           "count": 16383,
@@ -517,10 +517,10 @@
     },
     {
       "org": "cornell",
-      "total": 52094,
+      "total": 52093,
       "values": [
         {
-          "count": 11159,
+          "count": 11158,
           "term": "academic theses"
         },
         {
@@ -679,7 +679,7 @@
     },
     {
       "org": "harvard",
-      "total": 242292,
+      "total": 242304,
       "values": [
         {
           "count": 21224,
@@ -714,7 +714,7 @@
           "term": "photographic prints"
         },
         {
-          "count": 2207,
+          "count": 2208,
           "term": "photomechanical prints"
         },
         {
@@ -722,7 +722,7 @@
           "term": "clippings"
         },
         {
-          "count": 1643,
+          "count": 1644,
           "term": "history"
         },
         {
@@ -883,14 +883,14 @@
     },
     {
       "org": "princeton",
-      "total": 45844,
+      "total": 45849,
       "values": [
         {
           "count": 16134,
           "term": "manuscripts (documents)"
         },
         {
-          "count": 5615,
+          "count": 5613,
           "term": "manuscripts, arabic"
         },
         {
@@ -898,7 +898,7 @@
           "term": "correspondence"
         },
         {
-          "count": 1164,
+          "count": 1165,
           "term": "watermarks"
         },
         {
@@ -926,11 +926,11 @@
           "term": "early works"
         },
         {
-          "count": 769,
+          "count": 771,
           "term": "blind tooled bindings"
         },
         {
-          "count": 759,
+          "count": 760,
           "term": "autographs"
         }
       ]
@@ -1048,7 +1048,7 @@
     {
       "count": 3317,
       "org": "brown",
-      "total": 17450
+      "total": 17451
     },
     {
       "count": 97031,
@@ -1056,14 +1056,14 @@
       "total": 133649
     },
     {
-      "count": 13951,
+      "count": 13947,
       "org": "columbia",
-      "total": 103149
+      "total": 103145
     },
     {
-      "count": 11433,
+      "count": 11432,
       "org": "cornell",
-      "total": 52094
+      "total": 52093
     },
     {
       "count": 129,
@@ -1078,7 +1078,7 @@
     {
       "count": 47750,
       "org": "harvard",
-      "total": 242292
+      "total": 242304
     },
     {
       "count": 33,
@@ -1096,9 +1096,9 @@
       "total": 156851
     },
     {
-      "count": 14683,
+      "count": 14685,
       "org": "princeton",
-      "total": 45844
+      "total": 45849
     },
     {
       "count": 39843,
@@ -1302,7 +1302,7 @@
           "decade": 1780
         },
         {
-          "count": 145,
+          "count": 146,
           "decade": 1790
         },
         {
@@ -2128,7 +2128,7 @@
           "decade": 1870
         },
         {
-          "count": 914,
+          "count": 913,
           "decade": 1880
         },
         {
@@ -2140,7 +2140,7 @@
           "decade": 1900
         },
         {
-          "count": 4407,
+          "count": 4406,
           "decade": 1910
         },
         {
@@ -2148,11 +2148,11 @@
           "decade": 1920
         },
         {
-          "count": 9166,
+          "count": 9165,
           "decade": 1930
         },
         {
-          "count": 9691,
+          "count": 9690,
           "decade": 1940
         },
         {
@@ -2549,7 +2549,7 @@
           "decade": 2000
         },
         {
-          "count": 7623,
+          "count": 7622,
           "decade": 2010
         },
         {
@@ -3952,7 +3952,7 @@
           "decade": 1870
         },
         {
-          "count": 9466,
+          "count": 9467,
           "decade": 1880
         },
         {
@@ -3960,7 +3960,7 @@
           "decade": 1890
         },
         {
-          "count": 13939,
+          "count": 13938,
           "decade": 1900
         },
         {
@@ -3968,15 +3968,15 @@
           "decade": 1910
         },
         {
-          "count": 10171,
+          "count": 10172,
           "decade": 1920
         },
         {
-          "count": 14173,
+          "count": 14174,
           "decade": 1930
         },
         {
-          "count": 10127,
+          "count": 10128,
           "decade": 1940
         },
         {
@@ -3984,7 +3984,7 @@
           "decade": 1950
         },
         {
-          "count": 7106,
+          "count": 7104,
           "decade": 1960
         },
         {
@@ -3996,7 +3996,7 @@
           "decade": 1980
         },
         {
-          "count": 11484,
+          "count": 11485,
           "decade": 1990
         },
         {
@@ -4004,7 +4004,7 @@
           "decade": 2000
         },
         {
-          "count": 19355,
+          "count": 19357,
           "decade": 2010
         },
         {
@@ -5120,7 +5120,7 @@
           "decade": 1860
         },
         {
-          "count": 795,
+          "count": 797,
           "decade": 1870
         },
         {
@@ -5156,7 +5156,7 @@
           "decade": 1950
         },
         {
-          "count": 2530,
+          "count": 2531,
           "decade": 1960
         },
         {
@@ -5172,7 +5172,7 @@
           "decade": 1990
         },
         {
-          "count": 650,
+          "count": 651,
           "decade": 2000
         },
         {
