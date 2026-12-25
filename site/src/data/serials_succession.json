@@ -30,12 +30,12 @@
           "succ": 60046
         },
         "columbia": {
-          "pred": 58751,
-          "succ": 53115
+          "pred": 58753,
+          "succ": 53117
         },
         "cornell": {
           "pred": 62311,
-          "succ": 56244
+          "succ": 56245
         },
         "dartmouth": {
           "pred": 8339,
@@ -46,7 +46,7 @@
           "succ": 52406
         },
         "harvard": {
-          "pred": 100694,
+          "pred": 100695,
           "succ": 96096
         },
         "jhu": {
@@ -78,15 +78,15 @@
       "totals": {
         "brown": 60425,
         "chicago": 276679,
-        "columbia": 245641,
+        "columbia": 245649,
         "cornell": 237481,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480547,
+        "harvard": 480554,
         "jhu": 35157,
         "mit": 52744,
         "penn": 177029,
-        "princeton": 161564,
+        "princeton": 161568,
         "stanford": 370322,
         "yale": 237540
       }
@@ -142,7 +142,7 @@
           "8": 52
         },
         "columbia": {
-          "0": 42490,
+          "0": 42492,
           "1": 1238,
           "2": 2052,
           "3": 211,
@@ -153,7 +153,7 @@
           "8": 115
         },
         "cornell": {
-          "0": 43939,
+          "0": 43940,
           "1": 1178,
           "2": 3747,
           "3": 487,
@@ -193,7 +193,7 @@
           "4": 3344,
           "5": 237,
           "6": 1630,
-          "7": 6128,
+          "7": 6127,
           "8": 170
         },
         "jhu": {
@@ -267,21 +267,21 @@
       "totals": {
         "brown": 60425,
         "chicago": 276679,
-        "columbia": 245641,
+        "columbia": 245649,
         "cornell": 237481,
         "dartmouth": 34753,
         "duke": 491333,
-        "harvard": 480547,
+        "harvard": 480554,
         "jhu": 35157,
         "mit": 52744,
         "penn": 177029,
-        "princeton": 161564,
+        "princeton": 161568,
         "stanford": 370322,
         "yale": 237540
       }
     }
   },
-  "generated_at": "2026-12-24T15:02:40.036835+00:00",
+  "generated_at": "2026-12-25T15:02:42.868850+00:00",
   "sql": [
     {
       "label": "Serials linked to a predecessor / successor",

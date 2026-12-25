@@ -76,7 +76,7 @@
         "harvard": {
           "aggregator": 0,
           "finding_aid": null,
-          "other": 1744,
+          "other": 1746,
           "repository": null,
           "resolver": 46665,
           "vendor": null
@@ -107,7 +107,7 @@
         },
         "princeton": {
           "aggregator": 0,
-          "finding_aid": 6496,
+          "finding_aid": 6497,
           "other": 305,
           "repository": 0,
           "resolver": 7881,
@@ -124,7 +124,7 @@
         "yale": {
           "aggregator": null,
           "finding_aid": null,
-          "other": 96008,
+          "other": 96009,
           "repository": null,
           "resolver": 5432,
           "vendor": 51
@@ -138,13 +138,13 @@
         "cornell": 52093,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242304,
+        "harvard": 242308,
         "jhu": 1227,
         "mit": 63354,
         "penn": 156851,
-        "princeton": 45849,
+        "princeton": 45851,
         "stanford": 66011,
-        "yale": 96008
+        "yale": 96009
       }
     },
     "material_type": {
@@ -257,8 +257,8 @@
           "i": 140,
           "j": 49,
           "k": 6944,
-          "p": 83025,
-          "t": 134287
+          "p": 83028,
+          "t": 134288
         },
         "jhu": {
           "a": 19,
@@ -306,7 +306,7 @@
           "j": 21,
           "k": 442,
           "p": 3823,
-          "t": 30533
+          "t": 30535
         },
         "stanford": {
           "a": 13966,
@@ -321,7 +321,7 @@
           "t": 27692
         },
         "yale": {
-          "a": 7798,
+          "a": 7797,
           "c": 51,
           "d": 1635,
           "e": 45,
@@ -329,8 +329,8 @@
           "i": null,
           "j": 36,
           "k": 2909,
-          "p": 17749,
-          "t": 64186
+          "p": 17750,
+          "t": 64187
         }
       },
       "sql": "WITH arch AS (\n  SELECT org, pod_record_id, substr(value, 7, 1) AS rtype\n  FROM records\n  WHERE field_tag = 'LDR' AND length(value) >= 8\n    AND (substr(value, 7, 1) IN ('t','d','f','p')\n         OR substr(value, 8, 1) IN ('c','d'))\n)\nSELECT org, rtype AS category, count(*) AS n FROM arch GROUP BY org, rtype",
@@ -341,17 +341,17 @@
         "cornell": 52093,
         "dartmouth": 19490,
         "duke": 49478,
-        "harvard": 242304,
+        "harvard": 242308,
         "jhu": 1227,
         "mit": 63354,
         "penn": 156851,
-        "princeton": 45849,
+        "princeton": 45851,
         "stanford": 66011,
-        "yale": 96008
+        "yale": 96009
       }
     }
   },
-  "generated_at": "2026-12-24T15:02:40.036835+00:00",
+  "generated_at": "2026-12-25T15:02:42.868850+00:00",
   "genre": [
     {
       "org": "brown",
@@ -679,7 +679,7 @@
     },
     {
       "org": "harvard",
-      "total": 242304,
+      "total": 242308,
       "values": [
         {
           "count": 21224,
@@ -690,11 +690,11 @@
           "term": "broadsides"
         },
         {
-          "count": 6921,
+          "count": 6922,
           "term": "academic theses"
         },
         {
-          "count": 4011,
+          "count": 4012,
           "term": "the\u0300ses et e\u0301crits acade\u0301miques"
         },
         {
@@ -702,11 +702,11 @@
           "term": "photographs"
         },
         {
-          "count": 2282,
+          "count": 2283,
           "term": "dissertations"
         },
         {
-          "count": 2248,
+          "count": 2249,
           "term": "academic dissertation"
         },
         {
@@ -883,7 +883,7 @@
     },
     {
       "org": "princeton",
-      "total": 45849,
+      "total": 45851,
       "values": [
         {
           "count": 16134,
@@ -991,14 +991,14 @@
     },
     {
       "org": "yale",
-      "total": 96008,
+      "total": 96009,
       "values": [
         {
           "count": 20535,
           "term": "academic theses"
         },
         {
-          "count": 13308,
+          "count": 13310,
           "term": "manuscripts"
         },
         {
@@ -1076,9 +1076,9 @@
       "total": 49478
     },
     {
-      "count": 47750,
+      "count": 47752,
       "org": "harvard",
-      "total": 242304
+      "total": 242308
     },
     {
       "count": 33,
@@ -1096,9 +1096,9 @@
       "total": 156851
     },
     {
-      "count": 14685,
+      "count": 14686,
       "org": "princeton",
-      "total": 45849
+      "total": 45851
     },
     {
       "count": 39843,
@@ -1106,9 +1106,9 @@
       "total": 66011
     },
     {
-      "count": 96008,
+      "count": 96009,
       "org": "yale",
-      "total": 96008
+      "total": 96009
     }
   ],
   "sql": [
@@ -3972,7 +3972,7 @@
           "decade": 1920
         },
         {
-          "count": 14174,
+          "count": 14176,
           "decade": 1930
         },
         {
@@ -4000,7 +4000,7 @@
           "decade": 1990
         },
         {
-          "count": 10587,
+          "count": 10588,
           "decade": 2000
         },
         {
@@ -4008,7 +4008,7 @@
           "decade": 2010
         },
         {
-          "count": 2750,
+          "count": 2751,
           "decade": 2020
         }
       ]
@@ -5092,7 +5092,7 @@
           "decade": 1790
         },
         {
-          "count": 1871,
+          "count": 1872,
           "decade": 1800
         },
         {
@@ -5176,7 +5176,7 @@
           "decade": 2000
         },
         {
-          "count": 474,
+          "count": 475,
           "decade": 2010
         },
         {
@@ -6002,7 +6002,7 @@
           "decade": 1880
         },
         {
-          "count": 1617,
+          "count": 1618,
           "decade": 1890
         },
         {
