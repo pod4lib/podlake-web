@@ -236,7 +236,7 @@
         "code": "COO",
         "kind": "oclc",
         "org": "cornell",
-        "records": 93307,
+        "records": 93308,
         "registry_name": "Cornell University Library"
       },
       {
@@ -250,7 +250,7 @@
         "code": "NIC",
         "kind": "marc",
         "org": "cornell",
-        "records": 1084305,
+        "records": 1084303,
         "registry_name": "Cornell University Library"
       },
       {
@@ -1394,19 +1394,19 @@
       {
         "code": "NNC-EA-",
         "org": "columbia",
-        "parent": "NNC-EA",
+        "parent": "NNC",
         "records": null
       },
       {
         "code": "NNC-EA-CNNC-EA",
         "org": "columbia",
-        "parent": "NNC-EA",
+        "parent": "NNC",
         "records": null
       },
       {
         "code": "NNC-EA-NNC-EA",
         "org": "columbia",
-        "parent": "NNC-EA",
+        "parent": "NNC",
         "records": null
       },
       {
@@ -1622,7 +1622,7 @@
       {
         "code": "NNC-T-CNNC-T",
         "org": "columbia",
-        "parent": "NNC",
+        "parent": "NNC-T",
         "records": null
       },
       {
@@ -2006,13 +2006,13 @@
       {
         "code": "MH-L-",
         "org": "harvard",
-        "parent": "MH",
+        "parent": "MH-L",
         "records": null
       },
       {
         "code": "MH-L-CMH-L",
         "org": "harvard",
-        "parent": "MH",
+        "parent": "MH-L",
         "records": null
       },
       {
@@ -2084,13 +2084,13 @@
       {
         "code": "MH-MU-",
         "org": "harvard",
-        "parent": "MH",
+        "parent": "MH-MU",
         "records": null
       },
       {
         "code": "MH-MU-MH-MU",
         "org": "harvard",
-        "parent": "MH",
+        "parent": "MH-MU",
         "records": null
       },
       {
@@ -2582,19 +2582,19 @@
       {
         "code": "CST-H-",
         "org": "stanford",
-        "parent": "CST",
+        "parent": "CST-H",
         "records": null
       },
       {
         "code": "CST-H-CCST-H",
         "org": "stanford",
-        "parent": "CST",
+        "parent": "CST-H",
         "records": 18
       },
       {
         "code": "CST-H-CST-H",
         "org": "stanford",
-        "parent": "CST",
+        "parent": "CST-H",
         "records": null
       },
       {
@@ -3014,13 +3014,13 @@
       {
         "code": "CTY-D-",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-D",
         "records": null
       },
       {
         "code": "CTY-D-CCTY-D",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-D",
         "records": null
       },
       {
@@ -3122,19 +3122,19 @@
       {
         "code": "CTY-M-",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-M",
         "records": null
       },
       {
         "code": "CTY-M-CCTY-M",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-M",
         "records": null
       },
       {
         "code": "CTY-M-CTY-M",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-M",
         "records": null
       },
       {
@@ -3176,25 +3176,25 @@
       {
         "code": "CTY-MUS-",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": null
       },
       {
         "code": "CTY-MUS-CCTY-MUS",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": null
       },
       {
         "code": "CTY-MUS-CTY-MUS",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": 19
       },
       {
         "code": "CTY-MUS-MUS",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": null
       },
       {
@@ -3458,7 +3458,7 @@
           "CU-RIVES": 2577,
           "DARTMOUTH COLLEGE LIB": 106,
           "DGPO/DLC": 3011,
-          "DLC": 881311,
+          "DLC": 881312,
           "DLC-R": 4248,
           "DLC/ICU": 9370,
           "DNLM/DLC": 9648,
@@ -3691,7 +3691,7 @@
           "C3L": 17279,
           "CGU": 20827,
           "CONGRESSIONAL INFORMATION SERVICE": 28449,
-          "COO": 93307,
+          "COO": 93308,
           "CST": 17955,
           "CST-H": 4424,
           "CTY": 19097,
@@ -3730,7 +3730,7 @@
           "NAXOS": 0,
           "NDD": 8006,
           "NHD": 4190,
-          "NIC": 1084305,
+          "NIC": 1084303,
           "NJHACI": 0,
           "NJP": 17730,
           "NJROCCCS": 0,
@@ -4511,7 +4511,7 @@
         }
       ],
       "totals": {
-        "brown": 2280981,
+        "brown": 2280982,
         "chicago": 9711267,
         "columbia": 7240236,
         "cornell": 5260384,
@@ -4607,7 +4607,7 @@
           "brown": 4593,
           "chicago": 26016,
           "columbia": 30412,
-          "cornell": 1179464,
+          "cornell": 1179463,
           "dartmouth": 4809,
           "duke": 10618,
           "harvard": 32401,
@@ -4793,7 +4793,7 @@
       "matrix": {
         "brown": {
           "0": 413048,
-          "1": 642553,
+          "1": 642554,
           "10+": 179265,
           "2": 590326,
           "3-4": 421229,
@@ -4819,12 +4819,12 @@
           "no_040": 232916
         },
         "cornell": {
-          "0": 1410706,
-          "1": 2255727,
-          "10+": 104465,
+          "0": 1410705,
+          "1": 2255726,
+          "10+": 104466,
           "2": 1205912,
           "3-4": 724203,
-          "5-9": 442507,
+          "5-9": 442508,
           "no_040": 66542
         },
         "dartmouth": {
@@ -4920,7 +4920,7 @@
         }
       ],
       "totals": {
-        "brown": 2593207,
+        "brown": 2593208,
         "chicago": 9896680,
         "columbia": 8132756,
         "cornell": 6210062,
@@ -4936,11 +4936,11 @@
       }
     }
   },
-  "generated_at": "2026-12-27T15:01:57.539784+00:00",
+  "generated_at": "2026-12-28T15:02:31.720090+00:00",
   "per_org": [
     {
       "counts": {
-        "lc": 885579,
+        "lc": 885580,
         "none": 312226,
         "other": 1109165,
         "pod": 106983,
@@ -4954,7 +4954,7 @@
         "self": 0.0691
       },
       "org": "brown",
-      "records": 2593207
+      "records": 2593208
     },
     {
       "counts": {
@@ -4996,9 +4996,9 @@
       "counts": {
         "lc": 1692443,
         "none": 949678,
-        "other": 2102433,
+        "other": 2102434,
         "pod": 286044,
-        "self": 1179464
+        "self": 1179463
       },
       "mix": {
         "lc": 0.2725,
@@ -5533,13 +5533,13 @@
           },
           {
             "counts": {
-              "lc": 16803,
+              "lc": 16804,
               "none": 250,
               "other": 15520,
               "pod": 1450,
               "self": 6777
             },
-            "total": 40800,
+            "total": 40801,
             "year": 1997
           },
           {
@@ -7436,9 +7436,9 @@
               "none": 85024,
               "other": 83385,
               "pod": 13838,
-              "self": 54908
+              "self": 54907
             },
-            "total": 254858,
+            "total": 254857,
             "year": 1985
           },
           {
@@ -7456,11 +7456,11 @@
             "counts": {
               "lc": 16556,
               "none": 65777,
-              "other": 59105,
+              "other": 59106,
               "pod": 7128,
               "self": 44552
             },
-            "total": 193118,
+            "total": 193119,
             "year": 1987
           },
           {
