@@ -236,7 +236,7 @@
         "code": "COO",
         "kind": "oclc",
         "org": "cornell",
-        "records": 93309,
+        "records": 93310,
         "registry_name": "Cornell University Library"
       },
       {
@@ -481,7 +481,7 @@
         "code": "HUL",
         "kind": "oclc",
         "org": "harvard",
-        "records": 207334,
+        "records": 207336,
         "registry_name": "Harvard University \u2014 Harvard Library"
       },
       {
@@ -831,7 +831,7 @@
         "code": "PAU",
         "kind": "oclc",
         "org": "penn",
-        "records": 124756,
+        "records": 124812,
         "registry_name": "University of Pennsylvania Libraries \u2014 Penn Libraries"
       },
       {
@@ -852,7 +852,7 @@
         "code": "PU",
         "kind": "marc",
         "org": "penn",
-        "records": 488506,
+        "records": 488508,
         "registry_name": "University of Pennsylvania Libraries \u2014 Penn Libraries"
       },
       {
@@ -901,7 +901,7 @@
         "code": "NJP",
         "kind": "marc",
         "org": "princeton",
-        "records": 527491,
+        "records": 527493,
         "registry_name": "Princeton University Library \u2014 Firestone Library"
       },
       {
@@ -922,7 +922,7 @@
         "code": "PUL",
         "kind": "oclc",
         "org": "princeton",
-        "records": 219318,
+        "records": 219419,
         "registry_name": "Princeton University Library \u2014 Firestone Library"
       },
       {
@@ -1020,7 +1020,7 @@
         "code": "CTY",
         "kind": "marc",
         "org": "yale",
-        "records": 550936,
+        "records": 550935,
         "registry_name": "Yale University Library"
       },
       {
@@ -1209,7 +1209,7 @@
         "code": "YUS",
         "kind": "oclc",
         "org": "yale",
-        "records": 419376,
+        "records": 419382,
         "registry_name": "Yale University Library"
       },
       {
@@ -1394,19 +1394,19 @@
       {
         "code": "NNC-EA-",
         "org": "columbia",
-        "parent": "NNC-EA",
+        "parent": "NNC",
         "records": null
       },
       {
         "code": "NNC-EA-CNNC-EA",
         "org": "columbia",
-        "parent": "NNC-EA",
+        "parent": "NNC",
         "records": null
       },
       {
         "code": "NNC-EA-NNC-EA",
         "org": "columbia",
-        "parent": "NNC-EA",
+        "parent": "NNC",
         "records": null
       },
       {
@@ -1550,13 +1550,13 @@
       {
         "code": "NNC-M-",
         "org": "columbia",
-        "parent": "NNC",
+        "parent": "NNC-M",
         "records": null
       },
       {
         "code": "NNC-M-NNC-M",
         "org": "columbia",
-        "parent": "NNC",
+        "parent": "NNC-M",
         "records": null
       },
       {
@@ -1622,7 +1622,7 @@
       {
         "code": "NNC-T-CNNC-T",
         "org": "columbia",
-        "parent": "NNC",
+        "parent": "NNC-T",
         "records": null
       },
       {
@@ -2582,19 +2582,19 @@
       {
         "code": "CST-H-",
         "org": "stanford",
-        "parent": "CST-H",
+        "parent": "CST",
         "records": null
       },
       {
         "code": "CST-H-CCST-H",
         "org": "stanford",
-        "parent": "CST-H",
+        "parent": "CST",
         "records": 18
       },
       {
         "code": "CST-H-CST-H",
         "org": "stanford",
-        "parent": "CST-H",
+        "parent": "CST",
         "records": null
       },
       {
@@ -2726,19 +2726,19 @@
       {
         "code": "CST-LAW-",
         "org": "stanford",
-        "parent": "CST-LAW",
+        "parent": "CST",
         "records": null
       },
       {
         "code": "CST-LAW-CCST-LAW",
         "org": "stanford",
-        "parent": "CST-LAW",
+        "parent": "CST",
         "records": null
       },
       {
         "code": "CST-LAW-CST-LAW",
         "org": "stanford",
-        "parent": "CST-LAW",
+        "parent": "CST",
         "records": null
       },
       {
@@ -3014,13 +3014,13 @@
       {
         "code": "CTY-D-",
         "org": "yale",
-        "parent": "CTY-D",
+        "parent": "CTY",
         "records": null
       },
       {
         "code": "CTY-D-CCTY-D",
         "org": "yale",
-        "parent": "CTY-D",
+        "parent": "CTY",
         "records": null
       },
       {
@@ -3122,19 +3122,19 @@
       {
         "code": "CTY-M-",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-M",
         "records": null
       },
       {
         "code": "CTY-M-CCTY-M",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-M",
         "records": null
       },
       {
         "code": "CTY-M-CTY-M",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-M",
         "records": null
       },
       {
@@ -3176,25 +3176,25 @@
       {
         "code": "CTY-MUS-",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": null
       },
       {
         "code": "CTY-MUS-CCTY-MUS",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": null
       },
       {
         "code": "CTY-MUS-CTY-MUS",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": 19
       },
       {
         "code": "CTY-MUS-MUS",
         "org": "yale",
-        "parent": "CTY",
+        "parent": "CTY-MUS",
         "records": null
       },
       {
@@ -3691,7 +3691,7 @@
           "C3L": 17279,
           "CGU": 20827,
           "CONGRESSIONAL INFORMATION SERVICE": 28449,
-          "COO": 93309,
+          "COO": 93310,
           "CST": 17955,
           "CST-H": 4424,
           "CTY": 19097,
@@ -3701,7 +3701,7 @@
           "CU-RIVES": 12577,
           "DARTMOUTH COLLEGE LIB": 1286,
           "DGPO/DLC": 35135,
-          "DLC": 1665342,
+          "DLC": 1665343,
           "DLC-R": 27003,
           "DLC/ICU": 9987,
           "DNLM/DLC": 23155,
@@ -3735,7 +3735,7 @@
           "NJP": 17730,
           "NJROCCCS": 0,
           "NLC": 11359,
-          "NLM": 18207,
+          "NLM": 18208,
           "NNC": 11773,
           "NNC-L": 2469,
           "NYNYMAR": 23,
@@ -3956,7 +3956,7 @@
           "HMM": 17666,
           "HMS": 137330,
           "HMY": 121280,
-          "HUL": 207334,
+          "HUL": 207336,
           "HVL": 273020,
           "ICU": 5106,
           "ISJEAIW": 348172,
@@ -4173,11 +4173,11 @@
         },
         "penn": {
           "AGL": 1472,
-          "BTCTA": 31827,
-          "C3L": 21326,
+          "BTCTA": 31828,
+          "C3L": 21327,
           "CGU": 15170,
           "CONGRESSIONAL INFORMATION SERVICE": 28,
-          "COO": 15292,
+          "COO": 15295,
           "CST": 88041,
           "CST-H": 3007,
           "CTY": 16434,
@@ -4187,20 +4187,20 @@
           "CU-RIVES": 115604,
           "DARTMOUTH COLLEGE LIB": 547,
           "DGPO/DLC": 6608,
-          "DLC": 1190465,
-          "DLC-R": 24519,
+          "DLC": 1190578,
+          "DLC-R": 24520,
           "DLC/ICU": 6585,
           "DNLM/DLC": 33822,
           "DRB": 2232,
           "EAA": 42806,
           "GMOME": 59286,
           "GPO": 180327,
-          "HLS": 26300,
+          "HLS": 26301,
           "HMM": 125,
           "HMS": 33,
           "HMY": 3794,
-          "HUL": 13840,
-          "HVL": 1292,
+          "HUL": 13890,
+          "HVL": 1295,
           "ICU": 2147,
           "ISJEAIW": 685,
           "ITFIC": 56212,
@@ -4208,30 +4208,30 @@
           "MDBJ": 4760,
           "MDBPC": 771,
           "MIAAPQ": 3236,
-          "MIGCL": 115494,
+          "MIGCL": 115493,
           "MIU": 21687,
           "MWA": 113633,
           "MYG": 1938,
-          "N$T": 1899,
-          "NAXOS": 164787,
+          "N$T": 1898,
+          "NAXOS": 164788,
           "NDD": 5622,
           "NHD": 4580,
           "NIC": 21593,
-          "NJHACI": 101,
+          "NJHACI": 100,
           "NJP": 23294,
           "NJROCCCS": 1734,
-          "NLC": 14201,
+          "NLC": 14205,
           "NLM": 9132,
           "NNC": 11837,
           "NNC-L": 547,
           "NYNYMAR": 33,
-          "OCLKB": 120634,
-          "OHX": 80843,
+          "OCLKB": 120662,
+          "OHX": 80852,
           "OTU": 651,
-          "PAU": 124756,
-          "PU": 488506,
-          "PUL": 14664,
-          "RBN": 3395,
+          "PAU": 124812,
+          "PU": 488508,
+          "PUL": 14667,
+          "RBN": 3397,
           "RPB": 7453,
           "RPJCB": 378,
           "RQB": null,
@@ -4242,21 +4242,21 @@
           "UK-ES": 28260,
           "UKM": 48122,
           "UKMBAM-D": 162767,
-          "UKMGB": 23971,
+          "UKMGB": 24018,
           "UMI": 259855,
           "UTORBLW": 122037,
           "VAALASP": 101677,
           "VAALCD": 1232,
-          "YDX": 64250,
-          "YDXCP": 22186,
-          "YUS": 9299,
+          "YDX": 64317,
+          "YDXCP": 22187,
+          "YUS": 9303,
           "ZCU": 14132
         },
         "princeton": {
           "AGL": 891,
           "BTCTA": 39448,
           "C3L": 42929,
-          "CGU": 32125,
+          "CGU": 32126,
           "CONGRESSIONAL INFORMATION SERVICE": null,
           "COO": 29675,
           "CST": 22123,
@@ -4268,7 +4268,7 @@
           "CU-RIVES": 230,
           "DARTMOUTH COLLEGE LIB": 117,
           "DGPO/DLC": 8065,
-          "DLC": 1716677,
+          "DLC": 1716682,
           "DLC-R": 45389,
           "DLC/ICU": 12699,
           "DNLM/DLC": 11763,
@@ -4299,7 +4299,7 @@
           "NHD": 3448,
           "NIC": 22236,
           "NJHACI": null,
-          "NJP": 527491,
+          "NJP": 527493,
           "NJROCCCS": 0,
           "NLC": 20651,
           "NLM": 12087,
@@ -4311,7 +4311,7 @@
           "OTU": 340,
           "PAU": 11080,
           "PU": 12471,
-          "PUL": 219318,
+          "PUL": 219419,
           "RBN": 9676,
           "RPB": 5150,
           "RPJCB": 252,
@@ -4416,21 +4416,21 @@
         },
         "yale": {
           "AGL": 3409,
-          "BTCTA": 16661,
+          "BTCTA": 16662,
           "C3L": 60517,
           "CGU": 31340,
           "CONGRESSIONAL INFORMATION SERVICE": null,
           "COO": 42008,
           "CST": 29885,
           "CST-H": 10657,
-          "CTY": 550936,
+          "CTY": 550935,
           "CTY-BR": 135272,
           "CTY-D": 49386,
           "CTY-MUS": 50694,
           "CU-RIVES": 847,
           "DARTMOUTH COLLEGE LIB": 238,
           "DGPO/DLC": 5035,
-          "DLC": 1939724,
+          "DLC": 1939739,
           "DLC-R": 49325,
           "DLC/ICU": 12222,
           "DNLM/DLC": 30577,
@@ -4469,11 +4469,11 @@
           "NNC-L": 591,
           "NYNYMAR": 255,
           "OCLKB": 0,
-          "OHX": 94002,
+          "OHX": 94005,
           "OTU": 565,
           "PAU": 7600,
           "PU": 13522,
-          "PUL": 14491,
+          "PUL": 14493,
           "RBN": 10247,
           "RPB": 6469,
           "RPJCB": 511,
@@ -4483,16 +4483,16 @@
           "TZT": 53063,
           "UK-CBPIL": 0,
           "UK-ES": 922,
-          "UKM": 57649,
+          "UKM": 57651,
           "UKMBAM-D": 0,
-          "UKMGB": 9672,
+          "UKMGB": 9674,
           "UMI": 43,
           "UTORBLW": 17,
           "VAALASP": 0,
           "VAALCD": 0,
-          "YDX": 8338,
-          "YDXCP": 10003,
-          "YUS": 419376,
+          "YDX": 8344,
+          "YDXCP": 10008,
+          "YUS": 419382,
           "ZCU": 26081
         }
       },
@@ -4514,16 +4514,16 @@
         "brown": 2280982,
         "chicago": 9711267,
         "columbia": 7240236,
-        "cornell": 5260384,
+        "cornell": 5260385,
         "dartmouth": 1397070,
         "duke": 7343916,
-        "harvard": 12159317,
+        "harvard": 12159320,
         "jhu": 1322693,
         "mit": 1396724,
-        "penn": 6715673,
-        "princeton": 5731241,
+        "penn": 6716887,
+        "princeton": 5731401,
         "stanford": 9157280,
-        "yale": 6295493
+        "yale": 6295544
       }
     },
     "flow": {
@@ -4607,7 +4607,7 @@
           "brown": 4593,
           "chicago": 26016,
           "columbia": 30412,
-          "cornell": 1179463,
+          "cornell": 1179464,
           "dartmouth": 4809,
           "duke": 10618,
           "harvard": 32401,
@@ -4655,7 +4655,7 @@
           "cornell": 78251,
           "dartmouth": 20539,
           "duke": 33709,
-          "harvard": 1491588,
+          "harvard": 1491590,
           "jhu": 10906,
           "mit": 4162,
           "penn": 29169,
@@ -4694,23 +4694,23 @@
           "yale": 2015
         },
         "penn": {
-          "brown": 3773,
+          "brown": 3775,
           "chicago": 18954,
           "columbia": 29972,
-          "cornell": 36940,
+          "cornell": 36943,
           "dartmouth": 2232,
           "duke": 8202,
-          "harvard": 46899,
+          "harvard": 46953,
           "jhu": 9546,
           "mit": 2326,
-          "penn": 626217,
-          "princeton": 39896,
+          "penn": 626275,
+          "princeton": 39899,
           "stanford": 107447,
-          "yale": 33584
+          "yale": 33588
         },
         "princeton": {
           "brown": 9928,
-          "chicago": 38426,
+          "chicago": 38427,
           "columbia": 50892,
           "cornell": 51923,
           "dartmouth": 10861,
@@ -4719,7 +4719,7 @@
           "jhu": 6159,
           "mit": 1791,
           "penn": 24390,
-          "princeton": 796457,
+          "princeton": 796560,
           "stanford": 101248,
           "yale": 49568
         },
@@ -4749,9 +4749,9 @@
           "jhu": 7540,
           "mit": 1700,
           "penn": 22103,
-          "princeton": 59311,
+          "princeton": 59313,
           "stanford": 65260,
-          "yale": 1268832
+          "yale": 1268837
         }
       },
       "sql": [
@@ -4820,12 +4820,12 @@
         },
         "cornell": {
           "0": 1410704,
-          "1": 2255726,
-          "10+": 104467,
-          "2": 1205910,
-          "3-4": 724203,
-          "5-9": 442510,
-          "no_040": 66542
+          "1": 2255724,
+          "10+": 104470,
+          "2": 1205908,
+          "3-4": 724201,
+          "5-9": 442514,
+          "no_040": 66540
         },
         "dartmouth": {
           "0": 277542,
@@ -4846,13 +4846,13 @@
           "no_040": 1422877
         },
         "harvard": {
-          "0": 4287157,
+          "0": 4287158,
           "1": 3586075,
-          "10+": 304903,
+          "10+": 304904,
           "2": 1856003,
-          "3-4": 1317867,
-          "5-9": 1127956,
-          "no_040": 1598414
+          "3-4": 1317869,
+          "5-9": 1127955,
+          "no_040": 1598476
         },
         "jhu": {
           "0": 460416,
@@ -4873,39 +4873,39 @@
           "no_040": 13479
         },
         "penn": {
-          "0": 3112980,
-          "1": 1723295,
-          "10+": 192321,
-          "2": 871310,
-          "3-4": 769698,
-          "5-9": 717693,
-          "no_040": 331618
+          "0": 3113623,
+          "1": 1723359,
+          "10+": 192362,
+          "2": 871376,
+          "3-4": 769864,
+          "5-9": 717919,
+          "no_040": 331715
         },
         "princeton": {
-          "0": 1519431,
-          "1": 1853928,
+          "0": 1519558,
+          "1": 1853942,
           "10+": 119407,
-          "2": 1103724,
-          "3-4": 963781,
-          "5-9": 657044,
+          "2": 1103728,
+          "3-4": 963790,
+          "5-9": 657050,
           "no_040": 105289
         },
         "stanford": {
-          "0": 960560,
-          "1": 3318495,
-          "10+": 608139,
-          "2": 2506039,
-          "3-4": 1768928,
-          "5-9": 965017,
+          "0": 960323,
+          "1": 3318720,
+          "10+": 608146,
+          "2": 2506023,
+          "3-4": 1768885,
+          "5-9": 965081,
           "no_040": 154147
         },
         "yale": {
-          "0": 1915316,
-          "1": 2169670,
-          "10+": 69166,
-          "2": 1293223,
-          "3-4": 1012957,
-          "5-9": 403093,
+          "0": 1915320,
+          "1": 2169666,
+          "10+": 69179,
+          "2": 1293221,
+          "3-4": 1012955,
+          "5-9": 403133,
           "no_040": 201011
         }
       },
@@ -4923,20 +4923,20 @@
         "brown": 2593208,
         "chicago": 9896680,
         "columbia": 8132756,
-        "cornell": 6210062,
+        "cornell": 6210061,
         "dartmouth": 1701373,
         "duke": 8957886,
-        "harvard": 14078375,
+        "harvard": 14078440,
         "jhu": 1722372,
         "mit": 1447595,
-        "penn": 7718915,
-        "princeton": 6322604,
+        "penn": 7720218,
+        "princeton": 6322764,
         "stanford": 10281325,
-        "yale": 7064436
+        "yale": 7064485
       }
     }
   },
-  "generated_at": "2026-12-29T15:02:06.606450+00:00",
+  "generated_at": "2026-12-30T15:06:34.367948+00:00",
   "per_org": [
     {
       "counts": {
@@ -4994,11 +4994,11 @@
     },
     {
       "counts": {
-        "lc": 1692443,
-        "none": 949678,
-        "other": 2102434,
+        "lc": 1692444,
+        "none": 949676,
+        "other": 2102433,
         "pod": 286044,
-        "self": 1179463
+        "self": 1179464
       },
       "mix": {
         "lc": 0.2725,
@@ -5008,7 +5008,7 @@
         "self": 0.1899
       },
       "org": "cornell",
-      "records": 6210062
+      "records": 6210061
     },
     {
       "counts": {
@@ -5049,10 +5049,10 @@
     {
       "counts": {
         "lc": 3649713,
-        "none": 1919058,
-        "other": 6420051,
+        "none": 1919120,
+        "other": 6420052,
         "pod": 597965,
-        "self": 1491588
+        "self": 1491590
       },
       "mix": {
         "lc": 0.2592,
@@ -5062,7 +5062,7 @@
         "self": 0.1059
       },
       "org": "harvard",
-      "records": 14078375
+      "records": 14078440
     },
     {
       "counts": {
@@ -5102,11 +5102,11 @@
     },
     {
       "counts": {
-        "lc": 1215027,
-        "none": 1003242,
-        "other": 4534658,
-        "pod": 339771,
-        "self": 626217
+        "lc": 1215141,
+        "none": 1003331,
+        "other": 4535634,
+        "pod": 339837,
+        "self": 626275
       },
       "mix": {
         "lc": 0.1574,
@@ -5116,15 +5116,15 @@
         "self": 0.0811
       },
       "org": "penn",
-      "records": 7718915
+      "records": 7720218
     },
     {
       "counts": {
-        "lc": 1762199,
+        "lc": 1762204,
         "none": 591363,
-        "other": 2746817,
-        "pod": 425768,
-        "self": 796457
+        "other": 2746868,
+        "pod": 425769,
+        "self": 796560
       },
       "mix": {
         "lc": 0.2787,
@@ -5134,7 +5134,7 @@
         "self": 0.126
       },
       "org": "princeton",
-      "records": 6322604
+      "records": 6322764
     },
     {
       "counts": {
@@ -5156,11 +5156,11 @@
     },
     {
       "counts": {
-        "lc": 1989123,
-        "none": 768943,
-        "other": 2611433,
-        "pod": 426105,
-        "self": 1268832
+        "lc": 1989138,
+        "none": 768941,
+        "other": 2611462,
+        "pod": 426107,
+        "self": 1268837
       },
       "mix": {
         "lc": 0.2816,
@@ -5170,7 +5170,7 @@
         "self": 0.1796
       },
       "org": "yale",
-      "records": 7064436
+      "records": 7064485
     }
   ],
   "sql": [
@@ -7225,11 +7225,11 @@
             "counts": {
               "lc": 14,
               "none": 0,
-              "other": 177,
+              "other": 178,
               "pod": 0,
               "self": 12
             },
-            "total": 203,
+            "total": 204,
             "year": 1966
           },
           {
@@ -7368,9 +7368,9 @@
             "counts": {
               "lc": 54883,
               "none": 15686,
-              "other": 30685,
+              "other": 30684,
               "pod": 1808,
-              "self": 18948
+              "self": 18949
             },
             "total": 122010,
             "year": 1979
@@ -7410,8 +7410,8 @@
           },
           {
             "counts": {
-              "lc": 11625,
-              "none": 49012,
+              "lc": 11626,
+              "none": 49011,
               "other": 40449,
               "pod": 11108,
               "self": 25971
@@ -7445,11 +7445,11 @@
             "counts": {
               "lc": 18960,
               "none": 88080,
-              "other": 78361,
+              "other": 78360,
               "pod": 16177,
               "self": 70906
             },
-            "total": 272484,
+            "total": 272483,
             "year": 1986
           },
           {
@@ -7489,11 +7489,11 @@
             "counts": {
               "lc": 54186,
               "none": 43833,
-              "other": 46454,
+              "other": 46453,
               "pod": 8892,
               "self": 43124
             },
-            "total": 196489,
+            "total": 196488,
             "year": 1990
           },
           {
@@ -7522,11 +7522,11 @@
             "counts": {
               "lc": 75326,
               "none": 49203,
-              "other": 68188,
+              "other": 68189,
               "pod": 22915,
               "self": 63667
             },
-            "total": 279299,
+            "total": 279300,
             "year": 1993
           },
           {
@@ -7796,12 +7796,12 @@
           {
             "counts": {
               "lc": 16826,
-              "none": 507,
+              "none": 506,
               "other": 30685,
               "pod": 2149,
               "self": 9959
             },
-            "total": 60126,
+            "total": 60125,
             "year": 2018
           },
           {
@@ -9661,9 +9661,9 @@
           },
           {
             "counts": {
-              "lc": 54381,
+              "lc": 54380,
               "none": 51023,
-              "other": 120451,
+              "other": 120452,
               "pod": 12961,
               "self": 11036
             },
@@ -9881,13 +9881,13 @@
           },
           {
             "counts": {
-              "lc": 4259,
-              "none": 18874,
+              "lc": 4260,
+              "none": 18936,
               "other": 46672,
               "pod": 2848,
-              "self": 29316
+              "self": 29318
             },
-            "total": 101969,
+            "total": 102034,
             "year": 2026
           }
         ]
@@ -11307,35 +11307,35 @@
           },
           {
             "counts": {
-              "lc": 5876,
+              "lc": 5875,
               "none": 6459,
               "other": 991,
               "pod": 21,
               "self": 44
             },
-            "total": 13391,
+            "total": 13390,
             "year": 1971
           },
           {
             "counts": {
-              "lc": 11651,
-              "none": 20024,
+              "lc": 11652,
+              "none": 20018,
               "other": 6627,
               "pod": 105,
               "self": 96
             },
-            "total": 38503,
+            "total": 38498,
             "year": 1972
           },
           {
             "counts": {
-              "lc": 9702,
+              "lc": 9701,
               "none": 18388,
               "other": 6682,
               "pod": 167,
               "self": 91
             },
-            "total": 35030,
+            "total": 35029,
             "year": 1973
           },
           {
@@ -11352,89 +11352,89 @@
           {
             "counts": {
               "lc": 32851,
-              "none": 21567,
-              "other": 21330,
+              "none": 21564,
+              "other": 21331,
               "pod": 1105,
               "self": 666
             },
-            "total": 77519,
+            "total": 77517,
             "year": 1975
           },
           {
             "counts": {
-              "lc": 36118,
+              "lc": 36117,
               "none": 7432,
               "other": 16827,
               "pod": 1486,
               "self": 2114
             },
-            "total": 63977,
+            "total": 63976,
             "year": 1976
           },
           {
             "counts": {
-              "lc": 33671,
+              "lc": 33669,
               "none": 6902,
-              "other": 16996,
+              "other": 16994,
               "pod": 1161,
               "self": 2113
             },
-            "total": 60843,
+            "total": 60839,
             "year": 1977
           },
           {
             "counts": {
               "lc": 30339,
               "none": 7347,
-              "other": 20145,
+              "other": 20147,
               "pod": 1278,
               "self": 2221
             },
-            "total": 61330,
+            "total": 61332,
             "year": 1978
           },
           {
             "counts": {
               "lc": 22557,
               "none": 6771,
-              "other": 26630,
+              "other": 26631,
               "pod": 1759,
               "self": 1792
             },
-            "total": 59509,
+            "total": 59510,
             "year": 1979
           },
           {
             "counts": {
               "lc": 12975,
               "none": 28159,
-              "other": 24816,
+              "other": 24817,
               "pod": 1650,
               "self": 4728
             },
-            "total": 72328,
+            "total": 72329,
             "year": 1980
           },
           {
             "counts": {
-              "lc": 7562,
+              "lc": 7561,
               "none": 30543,
               "other": 35452,
               "pod": 1830,
               "self": 3721
             },
-            "total": 79108,
+            "total": 79107,
             "year": 1981
           },
           {
             "counts": {
               "lc": 7025,
               "none": 35577,
-              "other": 57216,
+              "other": 57217,
               "pod": 7746,
               "self": 4516
             },
-            "total": 112080,
+            "total": 112081,
             "year": 1982
           },
           {
@@ -11450,9 +11450,9 @@
           },
           {
             "counts": {
-              "lc": 8711,
+              "lc": 8712,
               "none": 38836,
-              "other": 58350,
+              "other": 58349,
               "pod": 11804,
               "self": 6707
             },
@@ -11463,9 +11463,9 @@
             "counts": {
               "lc": 12846,
               "none": 61263,
-              "other": 102975,
+              "other": 102977,
               "pod": 11610,
-              "self": 59305
+              "self": 59303
             },
             "total": 247999,
             "year": 1985
@@ -11476,31 +11476,31 @@
               "none": 89552,
               "other": 73679,
               "pod": 13776,
-              "self": 174249
+              "self": 174248
             },
-            "total": 364488,
+            "total": 364487,
             "year": 1986
           },
           {
             "counts": {
               "lc": 10094,
               "none": 39760,
-              "other": 57641,
+              "other": 57642,
               "pod": 6661,
               "self": 31738
             },
-            "total": 145894,
+            "total": 145895,
             "year": 1987
           },
           {
             "counts": {
-              "lc": 9602,
+              "lc": 9601,
               "none": 33142,
-              "other": 48121,
+              "other": 48123,
               "pod": 5799,
               "self": 19865
             },
-            "total": 116529,
+            "total": 116530,
             "year": 1988
           },
           {
@@ -11516,222 +11516,222 @@
           },
           {
             "counts": {
-              "lc": 41690,
+              "lc": 41692,
               "none": 48071,
-              "other": 82984,
+              "other": 82986,
               "pod": 59960,
               "self": 18415
             },
-            "total": 251120,
+            "total": 251124,
             "year": 1990
           },
           {
             "counts": {
-              "lc": 38274,
+              "lc": 38275,
               "none": 13897,
-              "other": 61805,
+              "other": 61807,
               "pod": 8048,
-              "self": 11820
+              "self": 11821
             },
-            "total": 133844,
+            "total": 133848,
             "year": 1991
           },
           {
             "counts": {
-              "lc": 44793,
+              "lc": 44794,
               "none": 30899,
-              "other": 77899,
+              "other": 77901,
               "pod": 10559,
               "self": 24886
             },
-            "total": 189036,
+            "total": 189039,
             "year": 1992
           },
           {
             "counts": {
               "lc": 35690,
               "none": 11612,
-              "other": 47569,
+              "other": 47570,
               "pod": 8239,
               "self": 18615
             },
-            "total": 121725,
+            "total": 121726,
             "year": 1993
           },
           {
             "counts": {
               "lc": 34864,
               "none": 6193,
-              "other": 54573,
+              "other": 54577,
               "pod": 8750,
               "self": 8343
             },
-            "total": 112723,
+            "total": 112727,
             "year": 1994
           },
           {
             "counts": {
               "lc": 30231,
               "none": 5543,
-              "other": 64594,
+              "other": 64597,
               "pod": 8280,
               "self": 8773
             },
-            "total": 117421,
+            "total": 117424,
             "year": 1995
           },
           {
             "counts": {
-              "lc": 27387,
+              "lc": 27388,
               "none": 4167,
-              "other": 35283,
+              "other": 35286,
               "pod": 7589,
               "self": 8974
             },
-            "total": 83400,
+            "total": 83404,
             "year": 1996
           },
           {
             "counts": {
               "lc": 36200,
               "none": 15209,
-              "other": 49240,
+              "other": 49242,
               "pod": 7513,
               "self": 12079
             },
-            "total": 120241,
+            "total": 120243,
             "year": 1997
           },
           {
             "counts": {
-              "lc": 51409,
-              "none": 64811,
-              "other": 57420,
+              "lc": 51408,
+              "none": 64812,
+              "other": 57424,
               "pod": 11488,
               "self": 13105
             },
-            "total": 198233,
+            "total": 198237,
             "year": 1998
           },
           {
             "counts": {
-              "lc": 47359,
+              "lc": 47356,
               "none": 59278,
-              "other": 52116,
-              "pod": 10436,
-              "self": 7579
+              "other": 52118,
+              "pod": 10438,
+              "self": 7580
             },
-            "total": 176768,
+            "total": 176770,
             "year": 1999
           },
           {
             "counts": {
               "lc": 34489,
               "none": 61415,
-              "other": 43772,
-              "pod": 7173,
+              "other": 43776,
+              "pod": 7172,
               "self": 5008
             },
-            "total": 151857,
+            "total": 151860,
             "year": 2000
           },
           {
             "counts": {
               "lc": 32706,
               "none": 10082,
-              "other": 47266,
+              "other": 47267,
               "pod": 6640,
               "self": 8435
             },
-            "total": 105129,
+            "total": 105130,
             "year": 2001
           },
           {
             "counts": {
               "lc": 31721,
               "none": 1625,
-              "other": 45799,
+              "other": 45804,
               "pod": 4872,
-              "self": 4382
+              "self": 4383
             },
-            "total": 88399,
+            "total": 88405,
             "year": 2002
           },
           {
             "counts": {
-              "lc": 27823,
+              "lc": 27824,
               "none": 1047,
-              "other": 50817,
+              "other": 50827,
               "pod": 4478,
               "self": 4828
             },
-            "total": 88993,
+            "total": 89004,
             "year": 2003
           },
           {
             "counts": {
               "lc": 27318,
               "none": 1168,
-              "other": 51308,
+              "other": 51311,
               "pod": 4113,
-              "self": 4513
+              "self": 4517
             },
-            "total": 88420,
+            "total": 88427,
             "year": 2004
           },
           {
             "counts": {
               "lc": 25761,
-              "none": 876,
-              "other": 56103,
+              "none": 875,
+              "other": 56105,
               "pod": 4811,
               "self": 5879
             },
-            "total": 93430,
+            "total": 93431,
             "year": 2005
           },
           {
             "counts": {
-              "lc": 26123,
+              "lc": 26122,
               "none": 798,
-              "other": 159427,
+              "other": 159428,
               "pod": 5252,
-              "self": 5199
+              "self": 5200
             },
-            "total": 196799,
+            "total": 196800,
             "year": 2006
           },
           {
             "counts": {
-              "lc": 23737,
+              "lc": 23738,
               "none": 886,
-              "other": 202937,
-              "pod": 3751,
+              "other": 202941,
+              "pod": 3753,
               "self": 4339
             },
-            "total": 235650,
+            "total": 235657,
             "year": 2007
           },
           {
             "counts": {
               "lc": 21944,
               "none": 597,
-              "other": 369066,
+              "other": 369069,
               "pod": 3268,
-              "self": 4411
+              "self": 4412
             },
-            "total": 399286,
+            "total": 399290,
             "year": 2008
           },
           {
             "counts": {
               "lc": 20631,
               "none": 354,
-              "other": 148792,
+              "other": 148794,
               "pod": 3460,
               "self": 4323
             },
-            "total": 177560,
+            "total": 177562,
             "year": 2009
           },
           {
@@ -11749,11 +11749,11 @@
             "counts": {
               "lc": 19934,
               "none": 2651,
-              "other": 92067,
+              "other": 92069,
               "pod": 3850,
               "self": 5508
             },
-            "total": 124010,
+            "total": 124012,
             "year": 2011
           },
           {
@@ -11762,163 +11762,163 @@
               "none": 6019,
               "other": 89684,
               "pod": 3193,
-              "self": 9234
+              "self": 9235
             },
-            "total": 126680,
+            "total": 126681,
             "year": 2012
           },
           {
             "counts": {
-              "lc": 18318,
+              "lc": 18319,
               "none": 2744,
-              "other": 80279,
+              "other": 80280,
               "pod": 2586,
               "self": 5654
             },
-            "total": 109581,
+            "total": 109583,
             "year": 2013
           },
           {
             "counts": {
               "lc": 16783,
               "none": 2717,
-              "other": 99547,
+              "other": 99551,
               "pod": 3177,
               "self": 4174
             },
-            "total": 126398,
+            "total": 126402,
             "year": 2014
           },
           {
             "counts": {
-              "lc": 18026,
-              "none": 2919,
-              "other": 98161,
+              "lc": 18027,
+              "none": 2918,
+              "other": 98162,
               "pod": 1998,
               "self": 4393
             },
-            "total": 125497,
+            "total": 125498,
             "year": 2015
           },
           {
             "counts": {
-              "lc": 16401,
+              "lc": 16402,
               "none": 4117,
-              "other": 123637,
-              "pod": 2659,
+              "other": 123640,
+              "pod": 2660,
               "self": 6077
             },
-            "total": 152891,
+            "total": 152896,
             "year": 2016
           },
           {
             "counts": {
               "lc": 21129,
               "none": 5525,
-              "other": 165305,
+              "other": 165307,
               "pod": 3111,
               "self": 7321
             },
-            "total": 202391,
+            "total": 202393,
             "year": 2017
           },
           {
             "counts": {
               "lc": 15489,
               "none": 4562,
-              "other": 103986,
-              "pod": 3932,
+              "other": 103989,
+              "pod": 3933,
               "self": 3844
             },
-            "total": 131813,
+            "total": 131817,
             "year": 2018
           },
           {
             "counts": {
-              "lc": 14138,
+              "lc": 14140,
               "none": 7081,
-              "other": 226090,
+              "other": 226091,
               "pod": 4748,
-              "self": 4048
+              "self": 4047
             },
-            "total": 256105,
+            "total": 256107,
             "year": 2019
           },
           {
             "counts": {
-              "lc": 11869,
+              "lc": 11871,
               "none": 4603,
-              "other": 127813,
-              "pod": 4073,
+              "other": 127815,
+              "pod": 4074,
               "self": 1796
             },
-            "total": 150154,
+            "total": 150159,
             "year": 2020
           },
           {
             "counts": {
-              "lc": 12371,
-              "none": 4270,
-              "other": 145192,
-              "pod": 4984,
+              "lc": 12372,
+              "none": 4269,
+              "other": 145199,
+              "pod": 4983,
               "self": 5036
             },
-            "total": 171853,
+            "total": 171859,
             "year": 2021
           },
           {
             "counts": {
-              "lc": 15727,
+              "lc": 15729,
               "none": 6524,
-              "other": 145070,
-              "pod": 5463,
+              "other": 145073,
+              "pod": 5464,
               "self": 8447
             },
-            "total": 181231,
+            "total": 181237,
             "year": 2022
           },
           {
             "counts": {
-              "lc": 14454,
-              "none": 4747,
-              "other": 93956,
+              "lc": 14467,
+              "none": 4735,
+              "other": 93965,
               "pod": 5969,
-              "self": 4058
+              "self": 4063
             },
-            "total": 123184,
+            "total": 123199,
             "year": 2023
           },
           {
             "counts": {
-              "lc": 9617,
-              "none": 3287,
-              "other": 88461,
+              "lc": 9672,
+              "none": 3279,
+              "other": 88474,
               "pod": 5912,
-              "self": 4924
+              "self": 4925
             },
-            "total": 112201,
+            "total": 112262,
             "year": 2024
           },
           {
             "counts": {
-              "lc": 6043,
+              "lc": 6066,
               "none": 3596,
-              "other": 199759,
-              "pod": 5465,
-              "self": 17656
+              "other": 199792,
+              "pod": 5473,
+              "self": 17657
             },
-            "total": 232519,
+            "total": 232584,
             "year": 2025
           },
           {
             "counts": {
-              "lc": 2260,
-              "none": 17675,
-              "other": 50017,
-              "pod": 2611,
-              "self": 7565
+              "lc": 2276,
+              "none": 17795,
+              "other": 50841,
+              "pod": 2663,
+              "self": 7610
             },
-            "total": 80128,
+            "total": 81185,
             "year": 2026
           }
         ]
@@ -12438,21 +12438,21 @@
               "lc": 28328,
               "none": 1679,
               "other": 68053,
-              "pod": 5170,
+              "pod": 5171,
               "self": 8007
             },
-            "total": 111237,
+            "total": 111238,
             "year": 2012
           },
           {
             "counts": {
               "lc": 25974,
               "none": 781,
-              "other": 67759,
+              "other": 67760,
               "pod": 4511,
               "self": 6888
             },
-            "total": 105913,
+            "total": 105914,
             "year": 2013
           },
           {
@@ -12514,11 +12514,11 @@
             "counts": {
               "lc": 16969,
               "none": 5679,
-              "other": 76079,
+              "other": 76081,
               "pod": 9647,
               "self": 8374
             },
-            "total": 116748,
+            "total": 116750,
             "year": 2019
           },
           {
@@ -12536,33 +12536,33 @@
             "counts": {
               "lc": 15530,
               "none": 885,
-              "other": 73364,
+              "other": 73365,
               "pod": 9405,
               "self": 6938
             },
-            "total": 106122,
+            "total": 106123,
             "year": 2021
           },
           {
             "counts": {
               "lc": 16498,
               "none": 1353,
-              "other": 71710,
+              "other": 71711,
               "pod": 8485,
               "self": 9894
             },
-            "total": 107940,
+            "total": 107941,
             "year": 2022
           },
           {
             "counts": {
-              "lc": 14636,
+              "lc": 14637,
               "none": 1401,
-              "other": 71064,
+              "other": 71066,
               "pod": 7520,
               "self": 11175
             },
-            "total": 105796,
+            "total": 105799,
             "year": 2023
           },
           {
@@ -12578,24 +12578,24 @@
           },
           {
             "counts": {
-              "lc": 8316,
+              "lc": 8319,
               "none": 2231,
-              "other": 67606,
+              "other": 67612,
               "pod": 4779,
-              "self": 15041
+              "self": 15042
             },
-            "total": 97973,
+            "total": 97983,
             "year": 2025
           },
           {
             "counts": {
-              "lc": 4596,
+              "lc": 4597,
               "none": 4770,
-              "other": 41210,
+              "other": 41248,
               "pod": 2696,
-              "self": 16383
+              "self": 16485
             },
-            "total": 69655,
+            "total": 69796,
             "year": 2026
           }
         ]
@@ -13382,13 +13382,13 @@
           },
           {
             "counts": {
-              "lc": 64274,
+              "lc": 64273,
               "none": 15047,
               "other": 47600,
               "pod": 3589,
               "self": 1423
             },
-            "total": 131933,
+            "total": 131932,
             "year": 1975
           },
           {
@@ -13462,65 +13462,65 @@
               "lc": 18290,
               "none": 29508,
               "other": 41158,
-              "pod": 4121,
+              "pod": 4120,
               "self": 14686
             },
-            "total": 107763,
+            "total": 107762,
             "year": 1982
           },
           {
             "counts": {
               "lc": 17812,
               "none": 37486,
-              "other": 40216,
+              "other": 40212,
               "pod": 4985,
               "self": 16451
             },
-            "total": 116950,
+            "total": 116946,
             "year": 1983
           },
           {
             "counts": {
               "lc": 19225,
-              "none": 45845,
-              "other": 42579,
+              "none": 45844,
+              "other": 42577,
               "pod": 8354,
               "self": 15938
             },
-            "total": 131941,
+            "total": 131938,
             "year": 1984
           },
           {
             "counts": {
               "lc": 21054,
               "none": 43847,
-              "other": 50074,
+              "other": 50073,
               "pod": 8462,
               "self": 20651
             },
-            "total": 144088,
+            "total": 144087,
             "year": 1985
           },
           {
             "counts": {
               "lc": 17683,
               "none": 48519,
-              "other": 51832,
+              "other": 51830,
               "pod": 7579,
               "self": 17195
             },
-            "total": 142808,
+            "total": 142806,
             "year": 1986
           },
           {
             "counts": {
-              "lc": 15519,
+              "lc": 15518,
               "none": 49279,
-              "other": 48763,
+              "other": 48762,
               "pod": 8288,
-              "self": 16053
+              "self": 16056
             },
-            "total": 137902,
+            "total": 137903,
             "year": 1987
           },
           {
@@ -13536,24 +13536,24 @@
           },
           {
             "counts": {
-              "lc": 27968,
+              "lc": 27969,
               "none": 55301,
               "other": 64198,
               "pod": 10469,
               "self": 22024
             },
-            "total": 179960,
+            "total": 179961,
             "year": 1989
           },
           {
             "counts": {
               "lc": 54356,
               "none": 44510,
-              "other": 62495,
+              "other": 62494,
               "pod": 14850,
               "self": 24831
             },
-            "total": 201042,
+            "total": 201041,
             "year": 1990
           },
           {
@@ -13592,23 +13592,23 @@
           {
             "counts": {
               "lc": 51041,
-              "none": 51587,
+              "none": 51586,
               "other": 66602,
               "pod": 18671,
-              "self": 28425
+              "self": 28424
             },
-            "total": 216326,
+            "total": 216324,
             "year": 1994
           },
           {
             "counts": {
               "lc": 48280,
               "none": 10697,
-              "other": 53542,
+              "other": 53541,
               "pod": 16348,
               "self": 27464
             },
-            "total": 156331,
+            "total": 156330,
             "year": 1995
           },
           {
@@ -13648,31 +13648,31 @@
             "counts": {
               "lc": 52548,
               "none": 5716,
-              "other": 67153,
+              "other": 67152,
               "pod": 16970,
               "self": 41372
             },
-            "total": 183759,
+            "total": 183758,
             "year": 1999
           },
           {
             "counts": {
               "lc": 54509,
               "none": 4385,
-              "other": 75346,
+              "other": 75345,
               "pod": 14685,
-              "self": 75982
+              "self": 75981
             },
-            "total": 224907,
+            "total": 224905,
             "year": 2000
           },
           {
             "counts": {
               "lc": 73109,
               "none": 6010,
-              "other": 97726,
+              "other": 97727,
               "pod": 18807,
-              "self": 139468
+              "self": 139467
             },
             "total": 335120,
             "year": 2001
@@ -13683,9 +13683,9 @@
               "none": 4797,
               "other": 88963,
               "pod": 19088,
-              "self": 44964
+              "self": 44963
             },
-            "total": 227670,
+            "total": 227669,
             "year": 2002
           },
           {
@@ -13714,11 +13714,11 @@
             "counts": {
               "lc": 45434,
               "none": 636,
-              "other": 72904,
+              "other": 72905,
               "pod": 9511,
               "self": 16662
             },
-            "total": 145147,
+            "total": 145148,
             "year": 2005
           },
           {
@@ -13736,22 +13736,22 @@
             "counts": {
               "lc": 38337,
               "none": 603,
-              "other": 68489,
+              "other": 68490,
               "pod": 8474,
               "self": 21024
             },
-            "total": 136927,
+            "total": 136928,
             "year": 2007
           },
           {
             "counts": {
               "lc": 40545,
               "none": 582,
-              "other": 69301,
+              "other": 69302,
               "pod": 7650,
               "self": 30437
             },
-            "total": 148515,
+            "total": 148516,
             "year": 2008
           },
           {
@@ -13767,13 +13767,13 @@
           },
           {
             "counts": {
-              "lc": 30437,
+              "lc": 30439,
               "none": 219,
-              "other": 56235,
+              "other": 56236,
               "pod": 4839,
               "self": 20476
             },
-            "total": 112206,
+            "total": 112209,
             "year": 2010
           },
           {
@@ -13791,110 +13791,110 @@
             "counts": {
               "lc": 24550,
               "none": 91,
-              "other": 49078,
+              "other": 49079,
               "pod": 3994,
               "self": 33888
             },
-            "total": 111601,
+            "total": 111602,
             "year": 2012
           },
           {
             "counts": {
               "lc": 18755,
               "none": 67,
-              "other": 45831,
+              "other": 45832,
               "pod": 2669,
               "self": 40897
             },
-            "total": 108219,
+            "total": 108220,
             "year": 2013
           },
           {
             "counts": {
-              "lc": 13161,
+              "lc": 13162,
               "none": 51,
-              "other": 33838,
+              "other": 33841,
               "pod": 2071,
               "self": 14567
             },
-            "total": 63688,
+            "total": 63692,
             "year": 2014
           },
           {
             "counts": {
-              "lc": 12717,
+              "lc": 12720,
               "none": 47,
-              "other": 27650,
+              "other": 27656,
               "pod": 1618,
-              "self": 15012
+              "self": 15013
             },
-            "total": 57044,
+            "total": 57054,
             "year": 2015
           },
           {
             "counts": {
-              "lc": 10090,
+              "lc": 10095,
               "none": 44,
-              "other": 25499,
-              "pod": 1951,
+              "other": 25504,
+              "pod": 1952,
               "self": 14941
             },
-            "total": 52525,
+            "total": 52536,
             "year": 2016
           },
           {
             "counts": {
               "lc": 11036,
               "none": 35,
-              "other": 32110,
+              "other": 32114,
               "pod": 2931,
               "self": 15890
             },
-            "total": 62002,
+            "total": 62006,
             "year": 2017
           },
           {
             "counts": {
-              "lc": 9526,
+              "lc": 9530,
               "none": 62,
-              "other": 40235,
-              "pod": 3221,
+              "other": 40241,
+              "pod": 3222,
               "self": 15139
             },
-            "total": 68183,
+            "total": 68194,
             "year": 2018
           },
           {
             "counts": {
-              "lc": 6929,
+              "lc": 6930,
               "none": 34,
-              "other": 39008,
-              "pod": 3767,
+              "other": 39012,
+              "pod": 3768,
               "self": 25133
             },
-            "total": 74871,
+            "total": 74877,
             "year": 2019
           },
           {
             "counts": {
               "lc": 7027,
               "none": 17,
-              "other": 24785,
+              "other": 24792,
               "pod": 2914,
               "self": 15521
             },
-            "total": 50264,
+            "total": 50271,
             "year": 2020
           },
           {
             "counts": {
               "lc": 7594,
               "none": 27,
-              "other": 32669,
+              "other": 32670,
               "pod": 5518,
               "self": 10486
             },
-            "total": 56294,
+            "total": 56295,
             "year": 2021
           },
           {
@@ -13947,9 +13947,9 @@
               "none": 0,
               "other": 32,
               "pod": 0,
-              "self": 8933
+              "self": 8938
             },
-            "total": 8965,
+            "total": 8970,
             "year": 2026
           }
         ]
